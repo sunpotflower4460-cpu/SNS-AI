@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:46206558280",
+  "status": "published",
+  "createdAt": "2026-11-29T00:28:51.060Z",
+  "updatedAt": "2026-11-29T00:28:52.275Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "完成曲からボーカルやドラムを分けたいPro Toolsユーザーへ。Stem Separatorは最大6種類に分離し、処理はローカルで完結。素材を外部サービスへアップロードせず試せます。元のマルチトラックがある曲の編集なら、出番は少ないかもしれません。",
+  "textHash": "54fa4a392756860031e1",
+  "mediaUrl": "https://edge.sitecorecloud.io/avidtech-d6a2e9a9/media/images/pro-tools/stem-separator/stem-separator-header.png?h=1080&iar=0&w=1920",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2126835748519243823",
+  "publishedAt": "2026-11-29T00:28:52.273Z"
+}
