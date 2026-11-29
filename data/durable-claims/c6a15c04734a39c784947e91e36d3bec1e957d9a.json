@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:46257325835",
+  "status": "published",
+  "createdAt": "2026-11-29T11:27:41.163Z",
+  "updatedAt": "2026-11-29T11:27:42.688Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "「こういうエフェクトを作りたい」と書いて、DAW内で呼び出す。Soundverse VSTは、同社のAIツールや自作した音源・エフェクトをDAWで使うための仕組み。試作をすぐ曲に当てたい人には面白い一方、ベータ版で導入時の警告もあり、安定性重視なら様子見で。",
+  "textHash": "0e753172622bf3e21d79",
+  "mediaUrl": "https://www.soundverse.ai/features/shots/vst-plugin-1.webp",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2127001551843594603",
+  "publishedAt": "2026-11-29T11:27:42.687Z"
+}
