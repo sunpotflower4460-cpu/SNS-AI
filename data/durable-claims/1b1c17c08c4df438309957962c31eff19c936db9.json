@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:46328977179",
+  "status": "published",
+  "createdAt": "2026-11-30T00:27:25.092Z",
+  "updatedAt": "2026-11-30T00:27:26.356Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "48本のフィルターを、鍵盤で弾いて鳴らす。AudioThing「Seconds」は、スペクトルを凍らせて別の音へ移したり、帯域ごとにリング変調したりできる実験系エフェクト。普通のEQより、音を素材から作り変えたい人向け。整音用なら手持ちのEQで十分かも。",
+  "textHash": "c3fb10a3d5a6a8e147f8",
+  "mediaUrl": "https://www.audiothing.net/_astro/Seconds@2x.B-n7qs_9.jpg",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2127197776576430303",
+  "publishedAt": "2026-11-30T00:27:26.355Z"
+}
