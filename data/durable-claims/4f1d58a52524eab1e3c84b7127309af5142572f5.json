@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:46544445109",
+  "status": "published",
+  "createdAt": "2026-12-01T00:21:04.226Z",
+  "updatedAt": "2026-12-01T00:21:05.569Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "一音を、漂う粒の雲に変える。Pine DSP「Blox Grain」は入力音を細かな粒に分け、広げたり、ピッチをずらしたり、直前の音を凍らせたりできます。コードを長いパッドへ変えたい人向け。普通の残響が欲しいだけなら、手持ちのリバーブで足りそう。",
+  "textHash": "fa24e48f7fc037749f00",
+  "mediaUrl": "https://pinedsp.com/images/Grain/grain-hero-poster.jpg",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2127558567414608251",
+  "publishedAt": "2026-12-01T00:21:05.569Z"
+}
