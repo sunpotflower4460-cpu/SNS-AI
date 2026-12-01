@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:46634562717",
+  "status": "published",
+  "createdAt": "2026-12-01T11:15:03.560Z",
+  "updatedAt": "2026-12-01T11:15:04.892Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "倍音を一つずつ描いて、音色を組み立てる。Sound Radix「Radical1」は、録音素材もスペクトルに変換して演奏できる加算合成シンセ。音を細かく設計したい人向けです。まず無料の単音版で試せるので、一般的なシンセの音作りで満足なら本体は急がなくても。",
+  "textHash": "65e2f0c92a41af4ef3da",
+  "mediaUrl": "https://www.soundradix.com/_app/immutable/assets/product-v1.sItLKxJc.webp",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2127723149277950054",
+  "publishedAt": "2026-12-01T11:15:04.892Z"
+}
