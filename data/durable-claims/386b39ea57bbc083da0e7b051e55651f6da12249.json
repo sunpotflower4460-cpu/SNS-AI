@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:46780081740",
+  "status": "published",
+  "createdAt": "2026-12-02T00:34:59.236Z",
+  "updatedAt": "2026-12-02T00:35:00.406Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "ノイズだけの区間を聴かせ、覚えたヒスや空調音を1ノブで抑えるÉpica Audio「Denoiser」。宅録の録音を整えたい人向け。音楽中のノイズを消しすぎると空気感も失うので、薄く使う前提で。",
+  "textHash": "fd9b6281afda5077e554",
+  "mediaUrl": "https://www.epicaaudio.com/images/webp/product-page/mixed/denoiser/main.webp",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2127924456991400373",
+  "publishedAt": "2026-12-02T00:35:00.405Z"
+}
