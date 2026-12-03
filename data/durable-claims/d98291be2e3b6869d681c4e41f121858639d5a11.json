@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:47096757570",
+  "status": "published",
+  "createdAt": "2026-12-03T11:31:40.509Z",
+  "updatedAt": "2026-12-03T11:31:42.916Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "動く粒とカーソルの位置から、メロディやリズムを生む「FieldSynth」。鍵盤で音を打ち込むより、動きからフレーズの種を探したい人向け。DAWへMIDIを送れます。",
+  "textHash": "7170205860939aeb3e49",
+  "mediaUrl": "https://thetinboxmusic.com/fieldsynth-screenshot.png",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2128452110572306719",
+  "publishedAt": "2026-12-03T11:31:42.915Z"
+}

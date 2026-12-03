@@ -3,11 +3,11 @@
   "accounts": {
     "music-tools-x": {
       "alg": "A256GCM",
-      "iv": "sKVl4Wsz/BjJFIwH",
-      "tag": "oV7ZdtBX0P8lWSKo/HkWNQ==",
-      "ciphertext": "8itGljlBLsdlIkP8U/pPU4+tlgpI+MhLu5l0fXU1PBXF+s6oHJPqCRCYmzqgPgItm9zv5jwFxVQTVVPoBmW8+69zLE7+aqL+kXAHM5qXnNUHyNYEuB2RSWkJx3qgqPTZSPuoLz7dsNQA/d/kzG8kdpaxljNvwZPntlINVYNvaN6Rtuu1Udl2sKxqMpS3SAITcyztuyGatlSVEFMyMNwoE08mFXle/Xbvx59cr27xu/rZ2m+cMQ9Ob3+EbY0qVcU9BIcOpMYarb+VWspJSgAk1Bw/4MuI/q+zeRFBW/z8hvjFauITl9MbU42kpyrjSUJFfO5kXxh22Pte90wh5V3cRqpoh24E8E0gpo+l29RIN+YjKL3TowaIdygP3QKnUSbeZkCBVdf10BuuVUN48xjS222mYxQnmSLgybzH5pFarxaWbs4PzPCGm/OlcnDdR4Pz45Y=",
-      "updatedAt": "2026-12-03T00:21:29.485Z"
+      "iv": "Wx2aMu1u7EH6qtb2",
+      "tag": "nZKH8mNgU68NLIJF9bwtIQ==",
+      "ciphertext": "PuYg6ft+UPHPLhgeJvoZ711wBPqWxDWBwaIIhXYxHHomxtYjn6JO0M35C7o9EmzhxAtg00T6GNwBf9uIrPkkFSJ7+kw8t/Gstmtb3U5zGS90OZGbAPPe3oTVEptXyg61xSN4q+qd/wq59jKc9YbFSu70/hDQTMTHZaCIvpfSv1iEXAbPtpMq4kNe+GdONdBMBp2mbNjioYQn8Ol/X0qjxeh9ToIo99fUFXgSu/ur7YV+Nvsa+IzT1A9k4BITCFWI6gNpBKNBimmp2eWVA3eeFqOY704WXNNv65zv+yonKE8cSY/NwYCTc3AxgJu+GUpGN8Ks9BLFkr29znq5/FVAV/hhonF4EG0oe5tKWc/6IwhyKR/k0UfYma729K4IrIyN+SbjbMmScpmxiUcSHuetg7SDJfvy2WCrF1qrb2DB8Pai/6bgQk2rOrWDyq5lWlut+Fs=",
+      "updatedAt": "2026-12-03T11:31:41.157Z"
     }
   },
-  "updatedAt": "2026-12-03T00:21:29.485Z"
+  "updatedAt": "2026-12-03T11:31:41.157Z"
 }
