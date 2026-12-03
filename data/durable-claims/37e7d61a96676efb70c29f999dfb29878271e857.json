@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:47002569881",
+  "status": "published",
+  "createdAt": "2026-12-03T00:21:28.516Z",
+  "updatedAt": "2026-12-03T00:21:30.693Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "録音したキックやスネアを、再生するサンプルではなく編集できるシンセ音に作り直す。Conceptual Machines「Rhythmica」は、音を測定してレイヤー化するドラム音源です。手持ちの一発音を調整して使いたい人向け。サンプルをそのまま鳴らすだけなら、追加しなくても。",
+  "textHash": "0418acf0f345d0cef06e",
+  "mediaUrl": "https://rhythmica.conceptualmachines.co.uk/img/hero.webp",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2128283448104157306",
+  "publishedAt": "2026-12-03T00:21:30.692Z"
+}
