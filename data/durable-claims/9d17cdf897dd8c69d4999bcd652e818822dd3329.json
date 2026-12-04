@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:47324579848",
+  "status": "published",
+  "createdAt": "2026-12-04T11:22:16.923Z",
+  "updatedAt": "2026-12-04T11:22:17.974Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "「物理モデリング」でも、振動板や弦を3D空間で組み立てる音源は珍しい。Anukari 1.1は、弦・板・管などの共鳴体を追加。既存シンセの音色を増やすより、音の発生機構から作りたい人向け。普通の音源で足りているなら急がなくても。",
+  "textHash": "ea9fcb4f3eabe0bf2abb",
+  "mediaUrl": "https://cdn.prod.website-files.com/699effc58badb8bdaa38f49a/6b10d5641eb7949c628e6fce_poster-1300-presets.jpg",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2128812129465630758",
+  "publishedAt": "2026-12-04T11:22:17.973Z"
+}
