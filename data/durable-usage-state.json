@@ -14,12 +14,11 @@
       }
     },
     "music-tools-x::dry-run-preview": {
-      "localDate": "2026-12-03",
+      "localDate": "2026-12-04",
       "counts": {
-        "openai": 13,
-        "webSearch": 8
+        "openai": 1
       }
     }
   },
-  "updatedAt": "2026-12-03T11:26:34.112Z"
+  "updatedAt": "2026-12-04T00:13:49.760Z"
 }
