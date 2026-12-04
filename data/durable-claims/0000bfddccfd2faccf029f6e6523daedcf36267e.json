@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:47238914079",
+  "status": "published",
+  "createdAt": "2026-12-04T00:50:32.733Z",
+  "updatedAt": "2026-12-04T00:50:34.220Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "GM音源を「古い音色の詰め合わせ」で終わらせない試み。Crow Hill CompanyのGUMは、General MIDIの128音色を月ごとに拡充するサンプル音源です。MIDIファイルを共有する相手と音色を揃えたい人に。大容量ライブラリを探しているなら、まず無料版で判断を。",
+  "textHash": "f0674de4519e48d367c2",
+  "mediaUrl": "https://thecrowhillcompany.com/wp-content/uploads/2026/11/TCHC_T_VKJJC_GUM01_exp_hero_launch-version-v2.webp",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2128653148600377829",
+  "publishedAt": "2026-12-04T00:50:34.219Z"
+}
