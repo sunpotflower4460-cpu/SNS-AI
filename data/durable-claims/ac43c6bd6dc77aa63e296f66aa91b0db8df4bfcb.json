@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:47455329348",
+  "status": "published",
+  "createdAt": "2026-12-05T00:34:29.956Z",
+  "updatedAt": "2026-12-05T00:34:31.264Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "鍵盤を押すたび、70年代の弦楽器風サウンドを鳴らす無料音源「D’Orchestra」。実機を49鍵ぶんサンプリングし、3つの収録チャンネルやエフェクトで調整できます。ヴィンテージなストリングスが欲しい人に。生演奏の奏法まで作り込みたいなら別の音源が向きそう。",
+  "textHash": "1e3dd03559f2708bb967",
+  "mediaUrl": "https://images.squarespace-cdn.com/content/v1/68bb593f8ca2ac1c9b2beaaf/39d04a55-ee19-4979-b7ae-6d5f8990e1ce/Screenshot+2026-11-30+at+7.28.50%E2%80%AFAM.jpg?format=1500w",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2129011498467144070",
+  "publishedAt": "2026-12-05T00:34:31.263Z"
+}
