@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:47513537758",
+  "status": "published",
+  "createdAt": "2026-12-05T11:15:43.125Z",
+  "updatedAt": "2026-12-05T11:15:45.093Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "DAWの中でコードを書き、音を鳴らす。Sonic Pi Pluginは、コードからシンセやリズムを組み立て、そのままMIDI出力や音声加工もできるライブコーディング環境。打ち込み中心の制作に、演奏の発想を持ち込みたい人向けです。",
+  "textHash": "d14c271551c54898ae59",
+  "mediaUrl": "https://sonic-pi.net/site/media/images/social-card-plugin.png",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2129172869049413845",
+  "publishedAt": "2026-12-05T11:15:45.092Z"
+}
