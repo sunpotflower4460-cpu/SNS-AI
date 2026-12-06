@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:47645065630",
+  "status": "published",
+  "createdAt": "2026-12-06T11:40:43.114Z",
+  "updatedAt": "2026-12-06T11:40:44.117Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "ボーカル処理を何個も立ち上げず、ひとつの画面でまとめたい人へ。13x Audioの無料「MOI」は、ピッチ補正・圧縮・サチュレーション・ダブリング・残響まで一体化。個別の細かな追い込みより、歌の処理を手早く組みたい人向け。",
+  "textHash": "1276a17f0df44e9049b5",
+  "mediaUrl": "https://13x.audio/shots/moi-og.jpg",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2129541544814227521",
+  "publishedAt": "2026-12-06T11:40:44.116Z"
+}
