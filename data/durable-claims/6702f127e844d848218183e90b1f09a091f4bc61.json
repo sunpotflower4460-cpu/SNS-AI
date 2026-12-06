@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:47591412722",
+  "status": "published",
+  "createdAt": "2026-12-06T01:07:33.892Z",
+  "updatedAt": "2026-12-06T01:07:35.287Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "ドラムの一発音を選ぶのでなく、音の地図を動いてキットを作る。Neutone Terraは数十万のドラム音を学習したモデルから、音をリアルタイム生成するドラム音源です。パターンごとに音を揺らしたい人向け。サンプルを細かく選びたい人は手持ちの音源で十分かも。現在は早期テスト受付中。",
+  "textHash": "5604bad692e8a3277815",
+  "mediaUrl": "https://i.ytimg.com/vi/CyerBPkloAM/maxresdefault.jpg",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2129382207793824049",
+  "publishedAt": "2026-12-06T01:07:35.286Z"
+}
