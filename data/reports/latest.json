@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T03:41:48.892Z",
+  "generatedAt": "2026-12-07T03:51:47.612Z",
   "policies": {
     "x": null,
     "instagram": null
@@ -46,190 +46,190 @@
         "avoid": []
       },
       "trends": {
-        "generatedAt": "2026-11-16T13:47:09.224Z",
+        "generatedAt": "2026-12-07T03:51:47.526Z",
         "summary": "Direct-fetch triage of 20 candidate(s) from 2 source(s).",
         "top": [
           {
-            "topic": "GullDSP Phathom：無料オープンソースのベース用プリアンプ／ディストーション",
-            "whyNow": "無料で、モダンなファジー・グロウル・クランチ系ベース音色に特化している。",
-            "angle": "定番のベース歪みとどう違うか、Windowsユーザー向けの無料候補として紹介。",
-            "relevance": 93,
-            "novelty": 84,
-            "usefulness": 86,
-            "priceValue": 98,
-            "newsworthiness": 78,
-            "japanNovelty": 89,
-            "audienceFit": 92,
-            "confidence": 88,
-            "risk": 12,
-            "url": "https://bedroomproducersblog.com/2026/11/16/gulldsp-phathom/",
-            "sourceId": "bedroom-producers-blog",
-            "vendor": null,
-            "product": null,
-            "publishedAt": "2026-11-16T13:44:03.000Z",
-            "opportunityScore": 90.9
-          },
-          {
-            "topic": "Audiomodern Filterstep 2：無料リズミック・フィルターの大型アップデート",
-            "whyNow": "無料プラグインにシーケンス機能と5つの追加エフェクトエンジンが加わった。",
-            "angle": "パッドやドローンを動かす無料候補として、初代所有者が更新する価値を整理。",
-            "relevance": 95,
-            "novelty": 83,
-            "usefulness": 90,
-            "priceValue": 99,
-            "newsworthiness": 88,
-            "japanNovelty": 84,
-            "audienceFit": 94,
-            "confidence": 93,
-            "risk": 10,
-            "url": "https://bedroomproducersblog.com/2026/11/16/audiomodern-filterstep-2/",
-            "sourceId": "bedroom-producers-blog",
-            "vendor": null,
-            "product": null,
-            "publishedAt": "2026-11-16T12:45:03.000Z",
-            "opportunityScore": 90.8
-          },
-          {
-            "topic": "Algoriffix Pitch Perfekt v2：ボーカル変換と4声ハーモニー対応",
-            "whyNow": "ボーカルからMIDIを生成するツールに、ボーカル変換と4声アレンジ機能が追加された。",
-            "angle": "歌メロのMIDI化からハーモニー生成まで、AI／音声処理ワークフローでの用途を紹介。",
-            "relevance": 91,
-            "novelty": 91,
-            "usefulness": 85,
-            "priceValue": 55,
-            "newsworthiness": 87,
-            "japanNovelty": 91,
-            "audienceFit": 89,
-            "confidence": 88,
-            "risk": 25,
-            "url": "https://bedroomproducersblog.com/2026/11/15/algoriffix-pitch-perfekt-v2/",
-            "sourceId": "bedroom-producers-blog",
-            "vendor": null,
-            "product": null,
-            "publishedAt": "2026-11-15T17:20:30.000Z",
-            "opportunityScore": 89.9
-          },
-          {
-            "topic": "RiverFlux Audio RF-BUS：Relicバンドルに追加された無料バスコンプレッサー",
-            "whyNow": "Relic 0.4.7で無料のステレオ・バスコンプレッサーが追加され、対応OSも広い。",
-            "angle": "既存のRelicバンドル所有者向けアップデート情報として、無料追加の実用性を確認。",
-            "relevance": 87,
-            "novelty": 79,
-            "usefulness": 82,
-            "priceValue": 96,
-            "newsworthiness": 78,
-            "japanNovelty": 88,
+            "topic": "Analog Obsession DBridge: 無料のダイオードブリッジ・コンプレッサー",
+            "whyNow": "macOS/Windows向けに無料でPatreonから公開されたと記載されている。",
+            "angle": "AO製品の評価が高い文脈で、無料で入手できる新作コンプとして紹介。ダウンロードはPatreon経由である点を明記する。",
+            "relevance": 85,
+            "novelty": 75,
+            "usefulness": 75,
+            "priceValue": 95,
+            "newsworthiness": 70,
+            "japanNovelty": 70,
             "audienceFit": 85,
-            "confidence": 86,
-            "risk": 13,
-            "url": "https://bedroomproducersblog.com/2026/11/15/riverflux-audio-rf-bus-free/",
+            "confidence": 80,
+            "risk": 15,
+            "url": "https://bedroomproducersblog.com/2026/12/05/dbridge-analog-obsession/",
             "sourceId": "bedroom-producers-blog",
             "vendor": null,
             "product": null,
-            "publishedAt": "2026-11-15T17:33:45.000Z",
-            "opportunityScore": 86.9
+            "publishedAt": "2026-12-05T11:23:37.000Z",
+            "opportunityScore": 82
           },
           {
-            "topic": "Tone Empire OptoRED：無料配布中のオプティカル・コンプレッサー",
-            "whyNow": "通常価格79ドルのプラグインが、クーポンコードで無料。終了日は未確認。",
-            "angle": "無料化の手順と、ボーカル・ベース・バス用途で試す価値を紹介。ただし終了条件を要確認。",
-            "relevance": 94,
-            "novelty": 72,
-            "usefulness": 87,
-            "priceValue": 99,
-            "newsworthiness": 93,
-            "japanNovelty": 79,
-            "audienceFit": 94,
-            "confidence": 89,
-            "risk": 28,
-            "url": "https://bedroomproducersblog.com/2026/11/16/tone-empire-optored-black-friday/",
+            "topic": "Session Loops PitchNet: 無料のオープンソース・ポリフォニックピッチエディタ",
+            "whyNow": "無料のオープンソースとして公開され、和音や弦楽の個別音を修正できると記載されている。",
+            "angle": "ボーカル以外にも和音の一音ずつ修正できる点を、AIリシンセシスを使う新しい手法として紹介。音質や対応範囲は検証が必要。",
+            "relevance": 70,
+            "novelty": 85,
+            "usefulness": 70,
+            "priceValue": 90,
+            "newsworthiness": 75,
+            "japanNovelty": 85,
+            "audienceFit": 70,
+            "confidence": 65,
+            "risk": 25,
+            "url": "https://rekkerd.org/free-pitchnet-open-source-pitch-editor-by-session-loops/",
+            "sourceId": "rekkerd",
+            "vendor": null,
+            "product": null,
+            "publishedAt": "2026-12-04T14:38:26.000Z",
+            "opportunityScore": 78.8
+          },
+          {
+            "topic": "Acustica Audio VISTA: 無料のプラグイン/ハードウェア測定アプリ",
+            "whyNow": "無料のスタンドアロン測定アプリとして公開されたと記載されている。",
+            "angle": "AI製プラグインが増えた状況で、プラグインの挙動を測定・比較できる無料ツールとして紹介。",
+            "relevance": 65,
+            "novelty": 70,
+            "usefulness": 70,
+            "priceValue": 90,
+            "newsworthiness": 65,
+            "japanNovelty": 85,
+            "audienceFit": 70,
+            "confidence": 75,
+            "risk": 10,
+            "url": "https://bedroomproducersblog.com/2026/12/04/acustica-audio-vista-analyzer/",
             "sourceId": "bedroom-producers-blog",
             "vendor": null,
             "product": null,
-            "publishedAt": "2026-11-16T12:39:19.000Z",
-            "opportunityScore": 86.1
+            "publishedAt": "2026-12-04T12:21:51.000Z",
+            "opportunityScore": 76.8
+          },
+          {
+            "topic": "u-he Tyrell Pro発表、12月中旬にパブリックベータ予定",
+            "whyNow": "無料のTyrell N6の上位版として発表され、12月中旬のパブリックベータが予定されていると記載されている。",
+            "angle": "無料で人気のN6との違いと、ベータ公開のタイミングを整理して紹介。価格や機能は未確定なので断定しない。",
+            "relevance": 70,
+            "novelty": 80,
+            "usefulness": 70,
+            "priceValue": 40,
+            "newsworthiness": 85,
+            "japanNovelty": 60,
+            "audienceFit": 75,
+            "confidence": 80,
+            "risk": 15,
+            "url": "https://bedroomproducersblog.com/2026/12/03/u-he-announces-tyrell-pro/",
+            "sourceId": "bedroom-producers-blog",
+            "vendor": null,
+            "product": null,
+            "publishedAt": "2026-12-03T14:24:35.000Z",
+            "opportunityScore": 75
+          },
+          {
+            "topic": "Ohlhorst Digital OD Examer: 無料のプラグイン解析アプリ",
+            "whyNow": "Windows/macOS/Linux対応の無料スタンドアロン解析アプリとして公開されたと記載されている。ニュースレター登録が必要。",
+            "angle": "プラグイン同士をグラフで比較できる点を紹介し、似た製品の比較判断に使える例として伝える。",
+            "relevance": 60,
+            "novelty": 65,
+            "usefulness": 65,
+            "priceValue": 90,
+            "newsworthiness": 55,
+            "japanNovelty": 90,
+            "audienceFit": 65,
+            "confidence": 75,
+            "risk": 10,
+            "url": "https://bedroomproducersblog.com/2026/12/02/od-examer/",
+            "sourceId": "bedroom-producers-blog",
+            "vendor": null,
+            "product": null,
+            "publishedAt": "2026-12-02T16:32:35.000Z",
+            "opportunityScore": 74.8
           }
         ],
         "sources": [
           {
-            "url": "https://bedroomproducersblog.com/2026/11/16/gulldsp-phathom/",
-            "title": "GullDSP Phathom is a FREE bass preamp and distortion plugin for Windows"
+            "url": "https://bedroomproducersblog.com/2026/12/06/tom-wolfesynth-vault-advent-2026/",
+            "title": "Tom Wolfe&#8217;s Synth Vault Advent offers FREE presets for Omnisphere, Pigments, and Diva"
           },
           {
-            "url": "https://bedroomproducersblog.com/2026/11/16/dyal-solo-kalimba/",
-            "title": "In Session Audio offers Dyad: Solo Kalimba FREE for Kontakt Player"
+            "url": "https://bedroomproducersblog.com/2026/12/06/eva-instruments-releases/",
+            "title": "EVA Instruments offers Nearizer FX, Upsizer FX, and Virtual Stage FX for $9 each"
           },
           {
-            "url": "https://bedroomproducersblog.com/2026/11/16/soundtrap-arturia-partnership/",
-            "title": "Soundtrap adds VST instrument support and partners with Arturia"
+            "url": "https://bedroomproducersblog.com/2026/12/05/dbridge-analog-obsession/",
+            "title": "DBridge is a FREE diode-bridge compressor from Analog Obsession"
           },
           {
-            "url": "https://bedroomproducersblog.com/2026/11/16/audiomodern-filterstep-2/",
-            "title": "Audiomodern updates FREE Filterstep 2 with new effects and sequencing modes"
+            "url": "https://bedroomproducersblog.com/2026/12/04/riemann-dub-techno-5-free/",
+            "title": "Riemann Dub Techno 5 sample pack is FREE for a limited time"
           },
           {
-            "url": "https://bedroomproducersblog.com/2026/11/16/tone-empire-optored-black-friday/",
-            "title": "Tone Empire offers OptoRED optical compressor FREE this Black Friday"
+            "url": "https://bedroomproducersblog.com/2026/12/04/acustica-audio-vista-analyzer/",
+            "title": "Acustica Audio releases VISTA, a FREE plugin and hardware analyzer"
           },
           {
-            "url": "https://bedroomproducersblog.com/2026/11/15/riverflux-audio-rf-bus-free/",
-            "title": "RiverFlux Audio adds RF-BUS FREE bus compressor to the Relic bundle"
+            "url": "https://bedroomproducersblog.com/2026/12/04/the-usual-suspects-jade-2/",
+            "title": "The Usual Suspects Jade, a FREE Roland RD-990 emulation, is available for download"
           },
           {
-            "url": "https://bedroomproducersblog.com/2026/11/15/algoriffix-pitch-perfekt-v2/",
-            "title": "Algoriffix Pitch Perfekt v2 adds vocal transformation and four-part harmony"
+            "url": "https://bedroomproducersblog.com/2026/12/04/my-drum-core-lite/",
+            "title": "MY DRUM CORE Lite is a new FREE drum plugin with one free acoustic kit"
           },
           {
-            "url": "https://bedroomproducersblog.com/2026/11/15/xfer-records-shrub/",
-            "title": "Xfer Records releases Shrub, a FREE Serum-based synthesizer for macOS, Windows, and Linux"
+            "url": "https://bedroomproducersblog.com/2026/12/03/veles-audios-feedback-emulator/",
+            "title": "Veles Audio&#8217;s FREE Feedback Emulator guitar plugin now supports macOS"
           },
           {
-            "url": "https://bedroomproducersblog.com/2026/11/13/audio-plugin-deals-black-friday/",
-            "title": "Audio Plugin Deals offers 17 plugins and sound packs in a FREE Black Friday Mega Bundle"
+            "url": "https://bedroomproducersblog.com/2026/12/03/boroz-feddsp/",
+            "title": "BOROZ is a FREE parallel saturation and compression plugin from fedDSP"
           },
           {
-            "url": "https://bedroomproducersblog.com/2026/11/13/stereoghost-releases-phasekicker-an-automatic-kick-bass-phase-alignment-plugin/",
-            "title": "StereoGhost releases PhaseKicker, an automatic kick-bass phase alignment plugin"
+            "url": "https://bedroomproducersblog.com/2026/12/03/warsaw-wave-revolt/",
+            "title": "Warsaw Wave updates Revolt Patchable Synth to v1.1 ($59 now)"
           },
           {
-            "url": "https://bedroomproducersblog.com/2026/11/13/six-cheap-plugin-boutique-deals/",
-            "title": "Six cheap Plugin Boutique deals starting at $5, plus a FREE gift"
+            "url": "https://bedroomproducersblog.com/2026/12/03/five-circles-vangelis-kontakt/",
+            "title": "Five Circles is a FREE Vangelis-inspired synth library for full Kontakt"
           },
           {
-            "url": "https://bedroomproducersblog.com/2026/11/13/dztl8-merg/",
-            "title": "DZTL8 releases Merg, a FREE stereo-to-mono plugin for macOS and Windows"
+            "url": "https://bedroomproducersblog.com/2026/12/03/nemabreak-free/",
+            "title": "NEMABREAK is a new sample mangler with a FREE three-source edition"
           },
           {
-            "url": "https://rekkerd.org/fabfilter-black-friday-sale-plugins-bundles/",
-            "title": "FabFilter Black Friday Sale: Save 25% on plugins &#038; bundles"
+            "url": "https://bedroomproducersblog.com/2026/12/03/u-he-announces-tyrell-pro/",
+            "title": "u-he announces Tyrell Pro: big brother to the FREE Tyrell N6"
           },
           {
-            "url": "https://rekkerd.org/pointblank-plugin-boutique-launch-basic-audio-programming-tutorial-course/",
-            "title": "Save 50% on Basic Audio Programming tutorial course by Pointblank"
+            "url": "https://bedroomproducersblog.com/2026/12/02/godlike-loops-loft-piano/",
+            "title": "Godlike Loops releases Loft Piano, a FREE upright piano plugin for macOS and Windows"
           },
           {
-            "url": "https://rekkerd.org/muze-everything-kontakt-instrument-library-bundle-sale/",
-            "title": "Muze Everything Bundle: 47 Kontakt libraries for $39.95 USD"
+            "url": "https://bedroomproducersblog.com/2026/12/02/od-examer/",
+            "title": "OD Examer is a FREE plugin and hardware analyzer for Windows, macOS, and Linux"
           },
           {
-            "url": "https://rekkerd.org/initial-audio-updates-difro-melody-generator-to-v2-5-incl-vst3-au/",
-            "title": "Initial Audio updates Difro melody generator to v2.5 incl. VST3/AU"
+            "url": "https://bedroomproducersblog.com/2026/12/02/slimverb-2-free/",
+            "title": "Get 2B Played Music&#8217;s SlimVerb 2 reverb plugin FREE with code SLIM2FREE"
           },
           {
-            "url": "https://rekkerd.org/soundghost-releases-fragment-cycling-audio-fragmenter-plugin/",
-            "title": "SoundGhost releases Fragment cycling audio fragmenter plugin"
+            "url": "https://rekkerd.org/audiodeluxe-december-gifts-uad-cooper-time-cube-mk-ii-eastwest-string-machine-uvi-prime8-and-more/",
+            "title": "AudioDeluxe December Gifts: UAD Cooper Time Cube Mk II, EastWest String Machine, UVI prime8+, and more"
           },
           {
-            "url": "https://rekkerd.org/free-filterstep-2-creative-motion-filter-by-audiomodern/",
-            "title": "FREE: Filterstep 2 creative motion filter by Audiomodern"
+            "url": "https://rekkerd.org/noiseash-launches-heater-3-intelligent-mixing-assistant-plugin/",
+            "title": "NoiseAsh launches Heater 3 intelligent mixing assistant plugin"
           },
           {
-            "url": "https://rekkerd.org/bandlab-pro-plan-on-sale/",
-            "title": "Black Friday Sale: Get 60% OFF BandLab Pro plan + Exclusive deal"
+            "url": "https://rekkerd.org/free-pitchnet-open-source-pitch-editor-by-session-loops/",
+            "title": "FREE: PitchNet open-source pitch editor by Session Loops"
           },
           {
-            "url": "https://rekkerd.org/ultimate-patches-releases-u-he-diva-ultimate-patches-volumes-12/",
-            "title": "Ultimate Patches releases U-he Diva Ultimate Patches — Volumes 1+2"
+            "url": "https://rekkerd.org/soundtoys-holiday-sale-plugins-bundles/",
+            "title": "Soundtoys Holiday Sale: Save up to 67% on plugins &#038; bundles"
           }
         ]
       },
@@ -282,11 +282,10 @@
           "open": false
         },
         "research": {
-          "failures": 2,
-          "lastFailure": "2026-12-07T03:41:48.814Z",
-          "lastSuccess": "2026-11-16T13:47:09.226Z",
-          "lastError": "Anthropic response was truncated by max_tokens.",
+          "failures": 0,
+          "lastSuccess": "2026-12-07T03:51:47.528Z",
           "openUntil": null,
+          "lastError": null,
           "open": false
         }
       },

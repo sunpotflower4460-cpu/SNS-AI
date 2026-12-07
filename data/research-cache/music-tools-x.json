@@ -150,6 +150,406 @@
         "topic": "Xfer Records Shrub：Serumベースの無料ウェーブテーブル・シンセ",
         "whyNow": "macOS・Windows・Linux対応のベータ版無料シンセとして登場した。"
       }
+    },
+    "a02fa1764f26dbdd85ad41fd38a51be95add8a1538d75cbdd0117ec4a45fb7fd": {
+      "firstSeenAt": "2026-12-07T03:51:47.525Z",
+      "lastSeenAt": "2026-12-07T03:51:47.525Z",
+      "evaluatedAt": "2026-12-07T03:51:47.525Z",
+      "evaluation": {
+        "index": 0,
+        "topic": "Tom Wolfe's Synth Vault Advent 2026: 毎日無料プリセット(Omnisphere/Pigments/Diva)",
+        "whyNow": "2026年12月のアドベント企画で、毎日無料プリセットが配布され、クリスマスに3つのサウンドバンクが公開されると明記されている。",
+        "angle": "既にOmnisphere/Pigments/Divaを持つ人向けに、期間限定で追加音色を無料で入手できる点を紹介。",
+        "relevance": 60,
+        "novelty": 45,
+        "usefulness": 70,
+        "priceValue": 85,
+        "newsworthiness": 50,
+        "japanNovelty": 75,
+        "audienceFit": 65,
+        "confidence": 80,
+        "risk": 10
+      }
+    },
+    "ef2212f0e1f24bc7572999eada81c7cfb903a9e71041a6c14ee3c21404225417": {
+      "firstSeenAt": "2026-12-07T03:51:47.525Z",
+      "lastSeenAt": "2026-12-07T03:51:47.525Z",
+      "evaluatedAt": "2026-12-07T03:51:47.525Z",
+      "evaluation": {
+        "index": 1,
+        "topic": "EVA Instruments Nearizer FX / Upsizer FX / Virtual Stage FX 各$9",
+        "whyNow": "3つの空間系エフェクトが各$9で提供されていると記載されている。",
+        "angle": "音像の前後・大きさを調整する空間系エフェクトを、低価格で試せる選択肢として紹介。",
+        "relevance": 70,
+        "novelty": 50,
+        "usefulness": 70,
+        "priceValue": 80,
+        "newsworthiness": 50,
+        "japanNovelty": 80,
+        "audienceFit": 70,
+        "confidence": 75,
+        "risk": 10
+      }
+    },
+    "834f27cdb41f77d0393cacc85c72a7ca5ea2d45af217bdd0d4cbd8df60390387": {
+      "firstSeenAt": "2026-12-07T03:51:47.525Z",
+      "lastSeenAt": "2026-12-07T03:51:47.525Z",
+      "evaluatedAt": "2026-12-07T03:51:47.525Z",
+      "evaluation": {
+        "index": 2,
+        "topic": "Analog Obsession DBridge: 無料のダイオードブリッジ・コンプレッサー",
+        "whyNow": "macOS/Windows向けに無料でPatreonから公開されたと記載されている。",
+        "angle": "AO製品の評価が高い文脈で、無料で入手できる新作コンプとして紹介。ダウンロードはPatreon経由である点を明記する。",
+        "relevance": 85,
+        "novelty": 75,
+        "usefulness": 75,
+        "priceValue": 95,
+        "newsworthiness": 70,
+        "japanNovelty": 70,
+        "audienceFit": 85,
+        "confidence": 80,
+        "risk": 15
+      }
+    },
+    "958267501ffc25cc303c88530d464795398c25980517c4981d32b7ea2a5786b7": {
+      "firstSeenAt": "2026-12-07T03:51:47.525Z",
+      "lastSeenAt": "2026-12-07T03:51:47.525Z",
+      "evaluatedAt": "2026-12-07T03:51:47.525Z",
+      "evaluation": {
+        "index": 3,
+        "topic": "Riemann Dub Techno 5 サンプルパックが期間限定無料",
+        "whyNow": "€29.95のサンプルパックが期間限定で無料になっていると記載されている。",
+        "angle": "ダブテクノ制作向けのループ・ワンショット・MIDIが含まれる素材として紹介。プラグインではない点を明確にする。",
+        "relevance": 50,
+        "novelty": 40,
+        "usefulness": 55,
+        "priceValue": 85,
+        "newsworthiness": 40,
+        "japanNovelty": 60,
+        "audienceFit": 50,
+        "confidence": 70,
+        "risk": 10
+      }
+    },
+    "ca8d7963e4cdc5201ad01b3373367dce8a28f67d10aa14116ce61d8ff2a9e2c6": {
+      "firstSeenAt": "2026-12-07T03:51:47.525Z",
+      "lastSeenAt": "2026-12-07T03:51:47.525Z",
+      "evaluatedAt": "2026-12-07T03:51:47.525Z",
+      "evaluation": {
+        "index": 4,
+        "topic": "Acustica Audio VISTA: 無料のプラグイン/ハードウェア測定アプリ",
+        "whyNow": "無料のスタンドアロン測定アプリとして公開されたと記載されている。",
+        "angle": "AI製プラグインが増えた状況で、プラグインの挙動を測定・比較できる無料ツールとして紹介。",
+        "relevance": 65,
+        "novelty": 70,
+        "usefulness": 70,
+        "priceValue": 90,
+        "newsworthiness": 65,
+        "japanNovelty": 85,
+        "audienceFit": 70,
+        "confidence": 75,
+        "risk": 10
+      }
+    },
+    "42e0044277b943fc38fb5bf9b43ffed65059d2d4b7b62821c850fb6d49d28d0b": {
+      "firstSeenAt": "2026-12-07T03:51:47.525Z",
+      "lastSeenAt": "2026-12-07T03:51:47.525Z",
+      "evaluatedAt": "2026-12-07T03:51:47.525Z",
+      "evaluation": {
+        "index": 5,
+        "topic": "The Usual Suspects Jade: 無料のRoland系エミュレーション音源",
+        "whyNow": "macOS/Windows/Linux向けに配布開始されたと記載されている。",
+        "angle": "90年代ROMplerの再現として、無料で試せる点を紹介。ただし機種名がRD-990とJD-990で混在しているため、正式名称の確認が必要。",
+        "relevance": 70,
+        "novelty": 55,
+        "usefulness": 65,
+        "priceValue": 95,
+        "newsworthiness": 60,
+        "japanNovelty": 70,
+        "audienceFit": 75,
+        "confidence": 55,
+        "risk": 35
+      }
+    },
+    "7694205b098666ba8e155a41572a2c6ac3757c4c163a9457f0f6d15f9938083d": {
+      "firstSeenAt": "2026-12-07T03:51:47.525Z",
+      "lastSeenAt": "2026-12-07T03:51:47.525Z",
+      "evaluatedAt": "2026-12-07T03:51:47.525Z",
+      "evaluation": {
+        "index": 6,
+        "topic": "Form & Frequency MY DRUM CORE Lite: 無料のドラム音源",
+        "whyNow": "無料版として公開され、アコースティックキット1つが含まれると記載されている。",
+        "angle": "Kontaktなどの大型サンプラーを使わずにドラムを鳴らしたい人向けの無料選択肢として紹介。",
+        "relevance": 60,
+        "novelty": 55,
+        "usefulness": 60,
+        "priceValue": 75,
+        "newsworthiness": 45,
+        "japanNovelty": 75,
+        "audienceFit": 60,
+        "confidence": 70,
+        "risk": 10
+      }
+    },
+    "b19d9abc35991d861f1cef2811e0b0e9a6c99bff53bca7e0b80dddc6c2bc00d7": {
+      "firstSeenAt": "2026-12-07T03:51:47.525Z",
+      "lastSeenAt": "2026-12-07T03:51:47.525Z",
+      "evaluatedAt": "2026-12-07T03:51:47.525Z",
+      "evaluation": {
+        "index": 7,
+        "topic": "Veles Audio Feedback Emulator: macOS対応",
+        "whyNow": "これまでWindows専用だったが、macOS版(AU/VST3)が公開されたと記載されている。",
+        "angle": "ギターのフィードバック表現を無料で試せるプラグインとして、Mac利用者向けに紹介。",
+        "relevance": 45,
+        "novelty": 60,
+        "usefulness": 45,
+        "priceValue": 85,
+        "newsworthiness": 40,
+        "japanNovelty": 80,
+        "audienceFit": 45,
+        "confidence": 70,
+        "risk": 10
+      }
+    },
+    "665c9ff95bf8eec26f65c13e1315bf6ad3647f19d191440769860f7939874b51": {
+      "firstSeenAt": "2026-12-07T03:51:47.525Z",
+      "lastSeenAt": "2026-12-07T03:51:47.525Z",
+      "evaluatedAt": "2026-12-07T03:51:47.525Z",
+      "evaluation": {
+        "index": 8,
+        "topic": "fedDSP BOROZ: 無料の並列サチュレーション/コンプ",
+        "whyNow": "macOS/Windows向けに無料公開されたと記載されている。",
+        "angle": "サチュレーターが既に多い人向けに、買い足しを避けたい判断材料として紹介。",
+        "relevance": 65,
+        "novelty": 40,
+        "usefulness": 55,
+        "priceValue": 85,
+        "newsworthiness": 45,
+        "japanNovelty": 75,
+        "audienceFit": 75,
+        "confidence": 75,
+        "risk": 10
+      }
+    },
+    "14194aaaf6a91a9085ff08eb0e777346145787568d88c297961ea1945fe57333": {
+      "firstSeenAt": "2026-12-07T03:51:47.525Z",
+      "lastSeenAt": "2026-12-07T03:51:47.525Z",
+      "evaluatedAt": "2026-12-07T03:51:47.525Z",
+      "evaluation": {
+        "index": 9,
+        "topic": "Warsaw Wave Revolt Patchable Synth v1.1 ($59、12/10まで)",
+        "whyNow": "v1.1のリリースとブラックフライデー価格$59が12月10日まで続くと記載されている。",
+        "angle": "パッチ可能なシンセとしての特徴を紹介し、期限付きセール価格で検討できる点を伝える。",
+        "relevance": 60,
+        "novelty": 45,
+        "usefulness": 60,
+        "priceValue": 65,
+        "newsworthiness": 50,
+        "japanNovelty": 80,
+        "audienceFit": 60,
+        "confidence": 70,
+        "risk": 15
+      }
+    },
+    "c7cbdcb9e98d11b9dc9d2f6c9f956969b8a7b1fb0cf7fae65c283d3a99df7f9d": {
+      "firstSeenAt": "2026-12-07T03:51:47.525Z",
+      "lastSeenAt": "2026-12-07T03:51:47.525Z",
+      "evaluatedAt": "2026-12-07T03:51:47.525Z",
+      "evaluation": {
+        "index": 10,
+        "topic": "Five Circles: Vangelis風の無料シンセライブラリ(フルKontakt必要)",
+        "whyNow": "無料で公開されたが、Kontakt Playerでは使えずフル版が必要と記載されている。",
+        "angle": "フル版Kontakt所有者向けの無料音源として、Kontakt Player非対応である点を最初に明記して紹介。",
+        "relevance": 55,
+        "novelty": 55,
+        "usefulness": 55,
+        "priceValue": 75,
+        "newsworthiness": 40,
+        "japanNovelty": 80,
+        "audienceFit": 55,
+        "confidence": 75,
+        "risk": 20
+      }
+    },
+    "1bdbfa6f04ddfd9070283d673828eb486272611a083f24674f59ecddf356a00c": {
+      "firstSeenAt": "2026-12-07T03:51:47.525Z",
+      "lastSeenAt": "2026-12-07T03:51:47.525Z",
+      "evaluatedAt": "2026-12-07T03:51:47.525Z",
+      "evaluation": {
+        "index": 11,
+        "topic": "Infinite Digits NEMABREAK: 無料3ソース版のサンプルマングラー",
+        "whyNow": "AmenBreak VSTの後継的な位置づけで、無料版が含まれると記載されている。",
+        "angle": "ブレイクビーツのスライス処理を、より意図的に組める新しいツールとして無料で試せる点を紹介。",
+        "relevance": 60,
+        "novelty": 65,
+        "usefulness": 60,
+        "priceValue": 80,
+        "newsworthiness": 55,
+        "japanNovelty": 80,
+        "audienceFit": 65,
+        "confidence": 70,
+        "risk": 10
+      }
+    },
+    "4eff64a31a1db72351f69c0ddb334c65f3da86da6883371d79fb891f7ed55252": {
+      "firstSeenAt": "2026-12-07T03:51:47.525Z",
+      "lastSeenAt": "2026-12-07T03:51:47.525Z",
+      "evaluatedAt": "2026-12-07T03:51:47.525Z",
+      "evaluation": {
+        "index": 12,
+        "topic": "u-he Tyrell Pro発表、12月中旬にパブリックベータ予定",
+        "whyNow": "無料のTyrell N6の上位版として発表され、12月中旬のパブリックベータが予定されていると記載されている。",
+        "angle": "無料で人気のN6との違いと、ベータ公開のタイミングを整理して紹介。価格や機能は未確定なので断定しない。",
+        "relevance": 70,
+        "novelty": 80,
+        "usefulness": 70,
+        "priceValue": 40,
+        "newsworthiness": 85,
+        "japanNovelty": 60,
+        "audienceFit": 75,
+        "confidence": 80,
+        "risk": 15
+      }
+    },
+    "63e00ff39cde31e427d677ae5b1fefe8e467a1cab72c1a5549fffc9b27efe553": {
+      "firstSeenAt": "2026-12-07T03:51:47.525Z",
+      "lastSeenAt": "2026-12-07T03:51:47.525Z",
+      "evaluatedAt": "2026-12-07T03:51:47.525Z",
+      "evaluation": {
+        "index": 13,
+        "topic": "Godlike Loops Loft Piano: 無料アップライトピアノ",
+        "whyNow": "macOS/Windows向けに無料で公開されたと記載されている。",
+        "angle": "無料ピアノ音源が続いている流れの中で、アップライトの音色を試せる選択肢として紹介。",
+        "relevance": 55,
+        "novelty": 50,
+        "usefulness": 60,
+        "priceValue": 90,
+        "newsworthiness": 45,
+        "japanNovelty": 80,
+        "audienceFit": 60,
+        "confidence": 75,
+        "risk": 10
+      }
+    },
+    "6d5e224a84e7c28fe74dbd8b8141ec9d3df4c426d25898ecf0e8496418c0a423": {
+      "firstSeenAt": "2026-12-07T03:51:47.525Z",
+      "lastSeenAt": "2026-12-07T03:51:47.525Z",
+      "evaluatedAt": "2026-12-07T03:51:47.525Z",
+      "evaluation": {
+        "index": 14,
+        "topic": "Ohlhorst Digital OD Examer: 無料のプラグイン解析アプリ",
+        "whyNow": "Windows/macOS/Linux対応の無料スタンドアロン解析アプリとして公開されたと記載されている。ニュースレター登録が必要。",
+        "angle": "プラグイン同士をグラフで比較できる点を紹介し、似た製品の比較判断に使える例として伝える。",
+        "relevance": 60,
+        "novelty": 65,
+        "usefulness": 65,
+        "priceValue": 90,
+        "newsworthiness": 55,
+        "japanNovelty": 90,
+        "audienceFit": 65,
+        "confidence": 75,
+        "risk": 10
+      }
+    },
+    "621a496361675c6ca97ae5254607aa3e8a98b581ba3fc7a3972828be40288195": {
+      "firstSeenAt": "2026-12-07T03:51:47.525Z",
+      "lastSeenAt": "2026-12-07T03:51:47.525Z",
+      "evaluatedAt": "2026-12-07T03:51:47.525Z",
+      "evaluation": {
+        "index": 15,
+        "topic": "2B Played Music SlimVerb 2: 無料コード SLIM2FREE(通常€59.99)",
+        "whyNow": "プロモーションコードで無料になっていると記載されている。コードの有効期限は本文からは不明。",
+        "angle": "通常価格€59.99のリバーブが期間限定で無料になる点を、リバーブを増やしたくない人向けに紹介。",
+        "relevance": 70,
+        "novelty": 45,
+        "usefulness": 70,
+        "priceValue": 95,
+        "newsworthiness": 65,
+        "japanNovelty": 70,
+        "audienceFit": 80,
+        "confidence": 80,
+        "risk": 15
+      }
+    },
+    "7cb4cd30b1b62443a3a294dca7ddea101827d405a2848ce0e70abe07445622e3": {
+      "firstSeenAt": "2026-12-07T03:51:47.525Z",
+      "lastSeenAt": "2026-12-07T03:51:47.525Z",
+      "evaluatedAt": "2026-12-07T03:51:47.525Z",
+      "evaluation": {
+        "index": 16,
+        "topic": "AudioDeluxe 12月ギフトキャンペーン(UAD Cooper Time Cube Mk II等)",
+        "whyNow": "12月の店舗での購入に対するギフト企画として記載されている。",
+        "angle": "購入特典の一覧として紹介。購入前提のキャンペーンなので、対象製品の価値を個別に判断する必要がある。",
+        "relevance": 45,
+        "novelty": 35,
+        "usefulness": 40,
+        "priceValue": 60,
+        "newsworthiness": 40,
+        "japanNovelty": 40,
+        "audienceFit": 45,
+        "confidence": 70,
+        "risk": 10
+      }
+    },
+    "dd9ba99793b1df747a3c6fce4d937c592d66d39f66669cce6f5fdc8882ca638d": {
+      "firstSeenAt": "2026-12-07T03:51:47.525Z",
+      "lastSeenAt": "2026-12-07T03:51:47.525Z",
+      "evaluatedAt": "2026-12-07T03:51:47.525Z",
+      "evaluation": {
+        "index": 17,
+        "topic": "NoiseAsh Heater 3: AI搭載の分析型ミキシング支援プラグイン",
+        "whyNow": "新製品として発表されたと記載されている。価格は本文に記載がない。",
+        "angle": "アナログモデリングとAI処理を組み合わせた新作として紹介。ただし性能はベンダーの主張のみなので、実機検証前提で慎重に扱う。",
+        "relevance": 60,
+        "novelty": 60,
+        "usefulness": 45,
+        "priceValue": 30,
+        "newsworthiness": 55,
+        "japanNovelty": 80,
+        "audienceFit": 60,
+        "confidence": 60,
+        "risk": 35
+      }
+    },
+    "ff0f278aeef612decefb49bc852dc235cab02d5691e833bd6382bd2c111dea67": {
+      "firstSeenAt": "2026-12-07T03:51:47.525Z",
+      "lastSeenAt": "2026-12-07T03:51:47.525Z",
+      "evaluatedAt": "2026-12-07T03:51:47.525Z",
+      "evaluation": {
+        "index": 18,
+        "topic": "Session Loops PitchNet: 無料のオープンソース・ポリフォニックピッチエディタ",
+        "whyNow": "無料のオープンソースとして公開され、和音や弦楽の個別音を修正できると記載されている。",
+        "angle": "ボーカル以外にも和音の一音ずつ修正できる点を、AIリシンセシスを使う新しい手法として紹介。音質や対応範囲は検証が必要。",
+        "relevance": 70,
+        "novelty": 85,
+        "usefulness": 70,
+        "priceValue": 90,
+        "newsworthiness": 75,
+        "japanNovelty": 85,
+        "audienceFit": 70,
+        "confidence": 65,
+        "risk": 25
+      }
+    },
+    "e7f07b8a802f6a9353fb82619a775bb12624c004613c987bbb25659ef5819424": {
+      "firstSeenAt": "2026-12-07T03:51:47.525Z",
+      "lastSeenAt": "2026-12-07T03:51:47.525Z",
+      "evaluatedAt": "2026-12-07T03:51:47.525Z",
+      "evaluation": {
+        "index": 19,
+        "topic": "Soundtoys Holiday Sale: 最大67〜69%オフ",
+        "whyNow": "Plugin Boutiqueでホリデーセールが数週間限定で実施されていると記載されている。個別製品は$39から、5.5バンドルは$299と記載されている。",
+        "angle": "高額バンドルをまとめ買いする判断と、個別購入で足りるかの判断を整理して紹介。",
+        "relevance": 65,
+        "novelty": 30,
+        "usefulness": 70,
+        "priceValue": 80,
+        "newsworthiness": 60,
+        "japanNovelty": 40,
+        "audienceFit": 65,
+        "confidence": 85,
+        "risk": 10
+      }
     }
   }
 }
