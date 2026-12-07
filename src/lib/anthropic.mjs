@@ -142,7 +142,13 @@ export async function anthropicGenerationRequest({ model, system, user, schema, 
       throw new Error(`Account id "${meta.accountId}" uses the reserved "::dry-run-preview" suffix; rename it in config/accounts.json.`);
     }
     const budgetAccountId = meta.dryRun ? `${meta.accountId}::dry-run-preview` : meta.accountId;
-    await consumeUsage(budgetAccountId, meta.account, 'anthropic', { operation: meta.operation || 'anthropic-generation', dryRun: Boolean(meta.dryRun) });
+    // Failover calls (Phase 3: an OpenAI credits/quota failure re-served here) are marked in the
+    // usage ledger so an operator can tell a routed Anthropic call from a failed-over one.
+    await consumeUsage(budgetAccountId, meta.account, 'anthropic', {
+      operation: meta.operation || 'anthropic-generation',
+      dryRun: Boolean(meta.dryRun),
+      ...(meta.failover ? { failover: true, failoverFrom: meta.failoverFrom || 'openai' } : {})
+    });
   }
 
   const body = {

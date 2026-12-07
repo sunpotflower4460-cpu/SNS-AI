@@ -205,7 +205,22 @@ async function requestAndParseAnthropic({ model, system, user, schema, maxOutput
   return { ...parsed, citations: [], transportModel: resolveAnthropicGenerationModel(meta.account, model) };
 }
 
-async function responseJson({ model, system, user, webSearch = false, schema = CANDIDATE_SCHEMA, name = 'social_output', accountId, account, operation, dryRun = false, provider = 'openai', openaiModel }) {
+// Provider failover eligibility (Phase 3): an OpenAI failure is worth re-serving on the Anthropic
+// transport only when it says the OpenAI side cannot serve this account at all right now -
+// credits exhausted, quota exceeded, or a rate limit that survived openaiRequest's own retries.
+// Schema rejections (400), malformed replies, moderation outcomes and local budget exhaustion
+// (BUDGET_EXHAUSTED carries no provider status) are NOT eligibility: re-asking Claude would not
+// fix them, and silently re-routing around the operator's own budget cap would defeat it.
+export function isProviderFailoverError(error) {
+  const status = Number(error?.status);
+  if (status === 402 || status === 429) return true;
+  const code = String(error?.body?.error?.code || error?.body?.error?.type || '');
+  if (code === 'insufficient_quota') return true;
+  const message = String(error?.message || '');
+  return /no credits remaining|insufficient_quota|exceeded your current quota|billing hard limit/i.test(message);
+}
+
+async function responseJson({ model, system, user, webSearch = false, schema = CANDIDATE_SCHEMA, name = 'social_output', accountId, account, operation, dryRun = false, provider = 'openai', openaiModel, searchRequired = false }) {
   const meta = { accountId, account, webSearch, operation: operation || name, dryRun };
 
   // Transport selection (Phase 2): the resolved route's provider finally reaches the actual call.
@@ -239,6 +254,38 @@ async function responseJson({ model, system, user, webSearch = false, schema = C
     { role: 'user', content: [{ type: 'input_text', text: user }] }
   ], text: { format: { type: 'json_schema', name, schema, strict: true } } };
   if (webSearch) body.tools = [{ type: 'web_search', search_context_size: 'medium' }];
+  try { return await requestViaOpenAi(body, meta); }
+  catch (error) {
+    // Provider failover (Phase 3): OpenAI is the preferred transport, but a credits/quota/rate
+    // failure must not stop the slot when the account also has a working Anthropic route - the
+    // 2026-12-07 evening slot died exactly this way ("You have no credits remaining") while a
+    // funded Claude key sat unused. The same call is re-served once on the Anthropic transport.
+    // Two deliberate exclusions:
+    // - searchRequired calls (generateTrendBrief): live web search + citations ARE the product,
+    //   and Claude's transport here cannot supply them, so the OpenAI error propagates as-is
+    //   instead of returning a silently search-less brief. Search-OPTIONAL calls (post
+    //   generation) fail over without the tool, mirroring the 400 fallback below which already
+    //   drops web search and still produces valid candidates (citations just come back empty).
+    // - Anthropic-side failures propagate, except a missing key, which re-throws the original
+    //   OpenAI error (the clearer diagnosis). The Anthropic budget guard still applies inside
+    //   the transport: BUDGET_EXHAUSTED propagates and never re-routes further.
+    if (searchRequired || !isProviderFailoverError(error)) throw error;
+    try {
+      const parsed = await requestAndParseAnthropic({
+        model, system, user, schema,
+        maxOutputTokens: Number(account?.generation?.maxOutputTokens ?? 8192),
+        meta: { ...meta, webSearch: false, failover: true, failoverFrom: 'openai' }
+      });
+      return { ...parsed, transportProvider: 'anthropic', failover: true, failoverFrom: 'openai' };
+    } catch (failoverError) {
+      if (failoverError?.code === 'ANTHROPIC_KEY_MISSING') throw error;
+      throw failoverError;
+    }
+  }
+}
+
+async function requestViaOpenAi(body, meta) {
+  const webSearch = Boolean(meta.webSearch);
   try { return { ...(await requestAndParse(body, meta)), transportProvider: 'openai' }; }
   catch (error) {
     if (Number(error.status) !== 400) throw error;
@@ -472,6 +519,7 @@ export async function generatePost(accountId, account, history = [], context = {
           tier: route.tier,
           provider: route.provider,
           effectiveProvider: transportProvider,
+          failover: Boolean(generated.failover),
           model: effectiveModel,
           reasons: route.reasons || [],
           escalationReason: route.escalationReason || route.reasons?.[0] || null,
@@ -510,7 +558,7 @@ export async function generateTrendBrief(accountId, account) {
   // for search-free calls. The route is still resolved and passed through so the day Claude's
   // search + structured JSON + citations combination is verified, this flips by config alone.
   const route = resolveRoute(account, 'trend-intelligence');
-  return responseJson({ model, provider: route.provider || 'openai', openaiModel: model, webSearch: true, schema: TREND_SCHEMA, name: 'trend_brief', accountId, account, operation: 'trend-intelligence',
+  return responseJson({ model, provider: route.provider || 'openai', openaiModel: model, webSearch: true, searchRequired: true, schema: TREND_SCHEMA, name: 'trend_brief', accountId, account, operation: 'trend-intelligence',
     system: 'Research current public information for one social account. Prefer recent, credible sources. Return trends that are actually relevant; do not force a trend. Risk includes misinformation, sensitivity, legal, and brand risk.',
     user: JSON.stringify({ promptVersion: PROMPT_VERSION, accountId, platform: account.platform, profile: account.profile || {}, instructions: account.instructions || '', topics: account.profile?.topics || [] }, null, 2) });
 }
