@@ -2,7 +2,8 @@ import { findNearDuplicate, safeDuplicateThreshold } from './duplicate.mjs';
 import { platformTextLimit, validateDraftText, xWeightedLength } from './safety.mjs';
 import { rankCandidates, shouldExplore } from './strategy-rank.mjs';
 import { consumeUsage } from '../ops/budget.mjs';
-import { resolveGenerationModel } from '../ai/router.mjs';
+import { resolveGenerationModel, resolveRoute } from '../ai/router.mjs';
+import { anthropicGenerationRequest, validateAgainstSchema } from './anthropic.mjs';
 
 const OPENAI_BASE = 'https://api.openai.com/v1';
 export const PROMPT_VERSION = 'sns-ai-2026-08-v3';
@@ -189,14 +190,53 @@ async function requestAndParse(body, meta) {
   return { ...parsed, citations: extractUrlCitations(response) };
 }
 
-async function responseJson({ model, system, user, webSearch = false, schema = CANDIDATE_SCHEMA, name = 'social_output', accountId, account, operation, dryRun = false }) {
-  const body = { model, store: false, max_output_tokens: Number(account?.generation?.maxOutputTokens ?? 3000), input: [
+// Anthropic transport for the generation path (Phase 2). The Messages API call, budget accounting
+// and schema sanitization live in src/lib/anthropic.mjs; this adapter keeps responseJson's return
+// shape ({ ...parsed, citations }) so callers do not care which provider produced the JSON. The
+// schema constraints Anthropic cannot accept (maxItems / minimum / maximum) were stripped before
+// sending and are enforced here on the parsed reply, exactly as the cheap-task path does.
+async function requestAndParseAnthropic({ model, system, user, schema, maxOutputTokens, meta }) {
+  const text = await anthropicGenerationRequest({ model, system, user, schema, maxOutputTokens }, meta);
+  const parsed = parseJsonText(text);
+  if (schema) validateAgainstSchema(parsed, schema);
+  return { ...parsed, citations: [] };
+}
+
+async function responseJson({ model, system, user, webSearch = false, schema = CANDIDATE_SCHEMA, name = 'social_output', accountId, account, operation, dryRun = false, provider = 'openai', openaiModel }) {
+  const meta = { accountId, account, webSearch, operation: operation || name, dryRun };
+
+  // Transport selection (Phase 2): the resolved route's provider finally reaches the actual call.
+  // Anthropic serves the route only when this call does not need web search - Claude's web search
+  // cannot yet be combined with structured JSON + citations in this codebase, so search-bearing
+  // calls stay on the OpenAI transport (see generateTrendBrief). A missing Anthropic key degrades
+  // to the OpenAI transport with the account's OpenAI generation model instead of failing the
+  // slot: the key is rolled out workflow by workflow, and the "provider unavailable -> fall
+  // forward" shape matches runAiTask's cheap-task behavior. Every other failure (budget
+  // exhaustion included) propagates - silently re-routing a budget-capped provider would defeat
+  // the cap the operator configured.
+  if (provider === 'anthropic' && !webSearch) {
+    try {
+      const parsed = await requestAndParseAnthropic({
+        model, system, user, schema,
+        maxOutputTokens: Number(account?.generation?.maxOutputTokens ?? 8192),
+        meta
+      });
+      return { ...parsed, transportProvider: 'anthropic' };
+    } catch (error) {
+      if (error?.code !== 'ANTHROPIC_KEY_MISSING') throw error;
+    }
+  }
+  // When the route names Anthropic but this call runs on OpenAI (web search, or the key-missing
+  // fallback above), the Claude model id must not leak into the OpenAI request: use the caller's
+  // OpenAI model when one was supplied.
+  const effectiveModel = provider === 'anthropic' ? (openaiModel || model) : model;
+
+  const body = { model: effectiveModel, store: false, max_output_tokens: Number(account?.generation?.maxOutputTokens ?? 3000), input: [
     { role: 'system', content: [{ type: 'input_text', text: system }] },
     { role: 'user', content: [{ type: 'input_text', text: user }] }
   ], text: { format: { type: 'json_schema', name, schema, strict: true } } };
   if (webSearch) body.tools = [{ type: 'web_search', search_context_size: 'medium' }];
-  const meta = { accountId, account, webSearch, operation: operation || name, dryRun };
-  try { return await requestAndParse(body, meta); }
+  try { return { ...(await requestAndParse(body, meta)), transportProvider: 'openai' }; }
   catch (error) {
     if (Number(error.status) !== 400) throw error;
     // Why this order: a 400 here is usually the schema + web_search COMBINATION being rejected,
@@ -209,13 +249,13 @@ async function responseJson({ model, system, user, webSearch = false, schema = C
     if (webSearch) {
       delete body.tools;
       activeMeta = { ...meta, webSearch: false };
-      try { return await requestAndParse(body, activeMeta); }
+      try { return { ...(await requestAndParse(body, activeMeta)), transportProvider: 'openai' }; }
       catch (retryError) {
         if (Number(retryError.status) !== 400) throw retryError;
       }
     }
     delete body.text;
-    return requestAndParse(body, activeMeta);
+    return { ...(await requestAndParse(body, activeMeta)), transportProvider: 'openai' };
   }
 }
 
@@ -367,14 +407,16 @@ export async function generatePost(accountId, account, history = [], context = {
     const prompt = generationPrompt(accountId, account, history, { ...context, route }, feedback);
     let generated;
     try {
-      generated = await responseJson({ model, system: prompt.system, user: prompt.user, webSearch, accountId, account, operation: 'post-generation', dryRun });
+      generated = await responseJson({ model, provider: route.provider, openaiModel: account.generation?.model || process.env.OPENAI_MODEL || 'gpt-5', system: prompt.system, user: prompt.user, webSearch, accountId, account, operation: 'post-generation', dryRun });
     } catch (error) {
       // A malformed-JSON response used to abort the whole slot on the spot, even though a fresh
       // generation usually parses (the 2026-11-11 dry-run failures were exactly this, twice in a
       // row). The attempts budget already exists for retries, so spend it - and tell the model
       // precisely what went wrong instead of re-rolling blind. Non-parse errors (budget, network,
-      // provider) still abort immediately; they are not fixed by asking again.
-      if (!isJsonParseError(error)) throw error;
+      // provider) still abort immediately; they are not fixed by asking again. The Anthropic
+      // transport's schema-validation and truncation failures get the same retry treatment: both
+      // mean "this reply was unusable", and a fresh generation usually satisfies the schema.
+      if (!isJsonParseError(error) && error?.code !== 'ANTHROPIC_SCHEMA_VALIDATION' && error?.code !== 'ANTHROPIC_TRUNCATED') throw error;
       lastParseError = error;
       parseErrorAttempts += 1;
       feedback = 'Previous response was not valid JSON; return compact strict JSON only.';
@@ -405,6 +447,11 @@ export async function generatePost(accountId, account, history = [], context = {
       // URL in the text only when it appended successfully or the model had already embedded it).
       const candidateUrl = candidateSourceUrl(winner);
       const winnerSourceUrl = candidateUrl && winner.text.includes(candidateUrl) ? candidateUrl : null;
+      // Report the transport that actually produced this draft, not just the resolved route: an
+      // Anthropic route served with web search (or with the key not yet wired into the workflow)
+      // ran on OpenAI with the account's OpenAI generation model, and the audit trail should say so.
+      const transportProvider = generated.transportProvider || route.provider || 'openai';
+      const effectiveModel = transportProvider === 'anthropic' ? model : (route.provider === 'anthropic' ? (account.generation?.model || process.env.OPENAI_MODEL || 'gpt-5') : model);
       return { text: winner.text, mediaPrompt: String(winner.mediaPrompt || ''), rationale: String(winner.rationale || ''),
         // The linkRequired/linkPurpose stamp is what lets the appended URL survive the downstream
         // link gates (editorial guards + link-gate) under the account's linkPolicy; canonicalUrl is
@@ -417,11 +464,12 @@ export async function generatePost(accountId, account, history = [], context = {
         predictedScore: winner.predictedScore, selectionMode: explore ? 'explore' : 'exploit',
         sources: generated.citations || [], promptVersion: PROMPT_VERSION,
         experimentApplied: Boolean(experiment && String(winner.features?.[experiment.dimension] || '') === String(experiment.variant)),
-        model, attempt, candidatesConsidered: ranked.length,
+        model: effectiveModel, attempt, candidatesConsidered: ranked.length,
         route: {
           tier: route.tier,
           provider: route.provider,
-          model,
+          effectiveProvider: transportProvider,
+          model: effectiveModel,
           reasons: route.reasons || [],
           escalationReason: route.escalationReason || route.reasons?.[0] || null,
           constrained: Boolean(route.constrained),
@@ -454,7 +502,12 @@ const TREND_SCHEMA = { type: 'object', additionalProperties: false, required: ['
 } };
 export async function generateTrendBrief(accountId, account) {
   const model = account.research?.model || account.generation?.model || process.env.OPENAI_MODEL || 'gpt-5';
-  return responseJson({ model, webSearch: true, schema: TREND_SCHEMA, name: 'trend_brief', accountId, account, operation: 'trend-intelligence',
+  // The trend brief always requires live web search with citations, so it stays on the OpenAI
+  // transport even when the account's route names Anthropic: responseJson only serves Anthropic
+  // for search-free calls. The route is still resolved and passed through so the day Claude's
+  // search + structured JSON + citations combination is verified, this flips by config alone.
+  const route = resolveRoute(account, 'trend-intelligence');
+  return responseJson({ model, provider: route.provider || 'openai', openaiModel: model, webSearch: true, schema: TREND_SCHEMA, name: 'trend_brief', accountId, account, operation: 'trend-intelligence',
     system: 'Research current public information for one social account. Prefer recent, credible sources. Return trends that are actually relevant; do not force a trend. Risk includes misinformation, sensitivity, legal, and brand risk.',
     user: JSON.stringify({ promptVersion: PROMPT_VERSION, accountId, platform: account.platform, profile: account.profile || {}, instructions: account.instructions || '', topics: account.profile?.topics || [] }, null, 2) });
 }

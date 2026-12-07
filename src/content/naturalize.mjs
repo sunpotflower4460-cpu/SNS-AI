@@ -1,5 +1,6 @@
 import { findNearDuplicate, safeDuplicateThreshold } from '../lib/duplicate.mjs';
 import { moderateText, openaiRequest } from '../lib/openai.mjs';
+import { anthropicGenerationRequest, validateAgainstSchema } from '../lib/anthropic.mjs';
 import { validateDraftText } from '../lib/safety.mjs';
 
 const NATURALIZATION_VERSION = 'naturalize-v2-chat-preferred';
@@ -71,6 +72,15 @@ export function naturalizationSettings(account = {}) {
     // accounts that want the anti-AI-feel polish applied as a matter of routine.
     reviewAlways: cfg.reviewAlways === true,
     model: cfg.model || account.generation?.model || process.env.OPENAI_MODEL || 'gpt-5',
+    // Phase 2: the deep review can run on Anthropic instead of OpenAI when the account opts in via
+    // generation.naturalization.provider. The review is a bounded, structured judgement call, so a
+    // Haiku-tier model is enough; resolution mirrors the Phase 1 priority (explicit naturalization
+    // model when it names a Claude model, then the account's ai.anthropicModel, then the
+    // ANTHROPIC_MODEL environment variable, then the Haiku default).
+    provider: cfg.provider === 'anthropic' ? 'anthropic' : 'openai',
+    anthropicModel: (typeof cfg.model === 'string' && cfg.model.startsWith('claude'))
+      ? cfg.model
+      : (account.ai?.anthropicModel || process.env.ANTHROPIC_MODEL || 'claude-haiku-5-5'),
     minNaturalness: finiteSetting(cfg.minNaturalness, 72),
     maxAiPatternRisk: finiteSetting(cfg.maxAiPatternRisk, 45),
     minVoiceFit: finiteSetting(cfg.minVoiceFit, 68),
@@ -133,6 +143,21 @@ async function requestReview(accountId, account, draft, context, settings, dryRu
     localAudit: localNaturalnessAudit(draft.text), features: draft.features || {}, rationale: draft.rationale || '',
     recentPosts, newestHumanFeedback: (context.humanFeedback || []).slice(0, 12)
   }, null, 2);
+  if (settings.provider === 'anthropic') {
+    // Anthropic transport (Phase 2): same review contract, served by the Messages API with the
+    // shared budget guard ('anthropic' kind, dry-run preview bucket included). The schema's
+    // unsupported constraints are stripped before sending and enforced on the parsed reply by
+    // validateAgainstSchema, mirroring the cheap-task path. A missing key, a refusal, a truncation
+    // or an invalid reply all surface as errors here and are handled by naturalizeDraft's existing
+    // fail-safe: the original draft is preserved untouched.
+    const text = await anthropicGenerationRequest(
+      { model: settings.anthropicModel, system, user, schema: REVIEW_SCHEMA },
+      { accountId, account, operation: 'post-naturalization', retries: 1, dryRun }
+    );
+    const parsed = parseJson(text);
+    validateAgainstSchema(parsed, REVIEW_SCHEMA);
+    return parsed;
+  }
   const body = {
     model: settings.model, store: false, max_output_tokens: 1200,
     input: [
