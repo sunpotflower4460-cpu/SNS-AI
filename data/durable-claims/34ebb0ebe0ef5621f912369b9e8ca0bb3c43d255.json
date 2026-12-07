@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:47723041616",
+  "status": "published",
+  "createdAt": "2026-12-07T00:32:19.790Z",
+  "updatedAt": "2026-12-07T00:32:21.558Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "MPE鍵盤の指の動きを、音の表情に変えたい人へ。無料のPresslingは、押し込み・音ごとのピッチ移動・音色変化に対応する音源。通常の鍵盤でも鳴らせますが、強みを活かすならMPE対応鍵盤向け。無料で10音色入り。",
+  "textHash": "f95bb0ad5369b20fce38",
+  "mediaUrl": "https://www.mpesynth.com/images/pressling/pressling-browser-lemon-code-cadenas-2x.png",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2129735730033246525",
+  "publishedAt": "2026-12-07T00:32:21.557Z"
+}
