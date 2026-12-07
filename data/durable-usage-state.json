@@ -8,9 +8,9 @@
       }
     },
     "music-tools-x": {
-      "localDate": "2026-11-16",
+      "localDate": "2026-12-07",
       "counts": {
-        "openai": 1
+        "anthropic": 1
       }
     },
     "music-tools-x::dry-run-preview": {
@@ -21,5 +21,5 @@
       }
     }
   },
-  "updatedAt": "2026-12-07T00:13:42.579Z"
+  "updatedAt": "2026-12-07T03:31:47.534Z"
 }
