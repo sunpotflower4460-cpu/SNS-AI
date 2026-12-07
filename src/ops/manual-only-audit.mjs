@@ -64,7 +64,7 @@ export async function auditManualOnly(root = ROOT) {
       if (!sameTriggerSet(triggers, expectedInfrastructureTriggers)) {
         errors.push(`${name} infrastructure triggers changed unexpectedly (found: ${triggers.join(', ') || 'none'})`);
       }
-      if (/\b(?:OPENAI_API_KEY|SOCIAL_CREDENTIALS_JSON|X_OAUTH2_STATE_KEY|MEDIA_SERVICE_TOKEN|CONVENIENCE_HUB_GITHUB_TOKEN)\b|\bsecrets\./.test(yaml)) {
+      if (/\b(?:OPENAI_API_KEY|ANTHROPIC_API_KEY|SOCIAL_CREDENTIALS_JSON|X_OAUTH2_STATE_KEY|MEDIA_SERVICE_TOKEN|CONVENIENCE_HUB_GITHUB_TOKEN)\b|\bsecrets\./.test(yaml)) {
         errors.push(`${name} infrastructure workflow must not receive SNS/provider secrets`);
       }
       if (/^\s*contents:\s*write\s*$/m.test(yaml)) errors.push(`${name} infrastructure workflow must not have contents:write`);

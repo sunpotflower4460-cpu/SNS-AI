@@ -138,7 +138,7 @@ export function validateStrictConfig(config) {
     const budgets = merged(config, account, 'budgets');
     strictBoolean(errors, id, 'budgets.enabled', budgets.enabled);
     if (budgets.enabled !== false) {
-      for (const key of ['openaiCallsPerDay', 'webSearchCallsPerDay', 'mediaCallsPerDay', 'imageGenerationsPerDay', 'videoGenerationsPerDay', 'groqCallsPerDay']) {
+      for (const key of ['openaiCallsPerDay', 'webSearchCallsPerDay', 'mediaCallsPerDay', 'imageGenerationsPerDay', 'videoGenerationsPerDay', 'groqCallsPerDay', 'anthropicCallsPerDay']) {
         strictNonNegativeInteger(errors, id, `budgets.${key}`, budgets[key]);
       }
     }
@@ -150,6 +150,16 @@ export function validateStrictConfig(config) {
     }
     if (ai.groqModel != null && typeof ai.groqModel !== 'string') errors.push(`${id}: ai.groqModel must be a string`);
     if (ai.openaiTriageModel != null && typeof ai.openaiTriageModel !== 'string') errors.push(`${id}: ai.openaiTriageModel must be a string`);
+    if (ai.anthropicModel != null && typeof ai.anthropicModel !== 'string') errors.push(`${id}: ai.anthropicModel must be a string`);
+    // Anthropic has its own paid API surface, so selecting it anywhere (account-wide providers, a
+    // per-task provider list, or a router tier) without a daily cap would silently opt the account
+    // into uncapped Claude spend. Require the cap explicitly instead of inheriting that risk.
+    const providerLists = [ai.providers, ...Object.values(ai.tasks && typeof ai.tasks === 'object' ? ai.tasks : {}).map((task) => task?.providers)];
+    const anthropicSelected = providerLists.some((list) => Array.isArray(list) && list.includes('anthropic'))
+      || Object.values(ai.router && typeof ai.router === 'object' ? ai.router : {}).some((route) => route?.provider === 'anthropic');
+    if (budgets.enabled !== false && anthropicSelected && budgets.anthropicCallsPerDay == null) {
+      errors.push(`${id}: budgets.anthropicCallsPerDay is required when Anthropic is selected`);
+    }
 
     const linkPolicy = merged(config, account, 'linkPolicy');
     strictBoolean(errors, id, 'linkPolicy.preferNoLink', linkPolicy.preferNoLink);

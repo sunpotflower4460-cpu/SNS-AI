@@ -287,9 +287,10 @@
       },
       "ai": {
         "openaiTriageModel": "gpt-5.6-luna",
+        "anthropicModel": "claude-haiku-5-5",
         "tasks": {
           "research-triage": {
-            "providers": ["openai", "groq"]
+            "providers": ["anthropic"]
           }
         },
         "router": {
@@ -298,6 +299,9 @@
           "high": { "provider": "openai", "model": "gpt-6.1-sol" },
           "critical": { "provider": "openai", "model": "gpt-6.1-sol" }
         }
+      },
+      "budgets": {
+        "anthropicCallsPerDay": 300
       },
       "analytics": {
         "checkpointsMinutes": [1440, 4320, 10080]

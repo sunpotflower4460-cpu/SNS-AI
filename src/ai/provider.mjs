@@ -1,7 +1,8 @@
 import { runGroqTask } from './groq.mjs';
 import { runOpenAiTask } from './openai-task.mjs';
+import { runAnthropicTask } from './anthropic-task.mjs';
 
-const PROVIDERS = { groq: runGroqTask, openai: runOpenAiTask };
+const PROVIDERS = { groq: runGroqTask, openai: runOpenAiTask, anthropic: runAnthropicTask };
 const DEFAULT_ORDER = ['groq', 'openai'];
 
 // Which providers to try, and in what order, for a given account/task. Per-task overrides

@@ -28,6 +28,8 @@ jobs:
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
       OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
       GITHUB_TOKEN: ${{ github.token }}
       GITHUB_REPOSITORY: ${{ github.repository }}
       SNS_DURABLE_BUDGETS: 'true'
@@ -64,12 +66,13 @@ jobs:
         id: intelligence_run
         shell: bash
         run: |
-          # Accounts with research.directFetch:true can run the low-cost path (direct fetch + Groq
+          # Accounts with research.directFetch:true can run the low-cost path (direct fetch + cheap
           # triage) without OPENAI_API_KEY - see docs/LOW_COST_RESEARCH.md. Only skip outright when
-          # NEITHER provider key is available, since at least one AI provider is always required
-          # somewhere in the pipeline (Web Search fallback needs OpenAI; triage needs Groq or OpenAI).
-          if [[ -z "${OPENAI_API_KEY:-}" && -z "${GROQ_API_KEY:-}" ]]; then
-            echo "Neither OPENAI_API_KEY nor GROQ_API_KEY is configured; skipping trend intelligence."
+          # NONE of the provider keys is available, since at least one AI provider is always required
+          # somewhere in the pipeline (Web Search fallback needs OpenAI; triage needs Groq, OpenAI,
+                    # or Anthropic.)
+          if [[ -z "${OPENAI_API_KEY:-}" && -z "${GROQ_API_KEY:-}" && -z "${ANTHROPIC_API_KEY:-}" ]]; then
+            echo "No AI provider key (OPENAI_API_KEY, GROQ_API_KEY, or ANTHROPIC_API_KEY) is configured; skipping trend intelligence."
             exit 0
           fi
           args=()

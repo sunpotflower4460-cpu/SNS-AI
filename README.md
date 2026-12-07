@@ -265,7 +265,7 @@ Autopilot / Publish / Analytics / Researchを別々のCircuitとして監視し�
 }
 ```
 
-金額ではなくAPI呼び出し回数で上限を掛けます。X API / OpenAI API側のcredits・billing・provider側rate limitは別途有効である必要があります。`budgets.groqCallsPerDay`はGroq research triage呼び出し専用の上限です。
+金額ではなくAPI呼び出し回数で上限を掛けます。X API / OpenAI API側のcredits・billing・provider側rate limitは別途有効である必要があります。`budgets.groqCallsPerDay`はGroq research triage呼び出し専用の上限です。`budgets.anthropicCallsPerDay`はClaude research triage呼び出し専用の上限で、Anthropicを選択したアカウントでは必須です。
 
 `npm run cost-report`（`src/reports/cost-report.mjs`）は、direct-fetch件数・重複除外件数・Groq/OpenAI/Web Search呼び出し件数・X APIのURL付き/なし投稿数と概算月額コスト（`config/x-api-pricing.json`をoperatorが実料金で埋めた場合のみ意味を持つ見積もり）を`data/reports/cost.{json,md}`にまとめます。
 
@@ -324,6 +324,10 @@ InstagramはProfessional（Business / Creator）アカウントを使い、Insta
 
 `research.directFetch: true`のアカウントで、記事要約・新規性判定・価値判定などの軽いresearch triageを低コストに実行するために使います（[`docs/LOW_COST_RESEARCH.md`](docs/LOW_COST_RESEARCH.md)）。**未設定でもSNS-AI全体は落ちません** — このkeyが無い、または失敗した場合は自動的にOpenAI（`OPENAI_API_KEY`）へfallbackし、OpenAIのみの構成が引き続き動作します。
 
+### `ANTHROPIC_API_KEY`（任意・Phase 1）
+
+Claudeをresearch triageのプロバイダとして選択したアカウント用です（[`docs/LOW_COST_RESEARCH.md`](docs/LOW_COST_RESEARCH.md)）。Phase 1では `SNS Trend Intelligence` workflowにだけ注入し、投稿生成・Moderation・Web Searchには使いません。Claude APIはChatGPT/Claude契約とは別のAPI billingが必要です。
+
 ### `MEDIA_SERVICE_TOKEN`（任意）
 
 外部`media.endpoint`がBearer Tokenを要求する場合のみ使います。
@@ -331,6 +335,7 @@ InstagramはProfessional（Business / Creator）アカウントを使い、Insta
 ## 任意のRepository Variables
 
 - `OPENAI_MODEL` — 投稿生成モデルの上書き。**ただし`config/accounts.json`の`defaults.generation.model`が設定されている間は効きません**（defaultsが全アカウントにmergeされ、`account.generation.model`が常に優先されるため）。モデルを変えるならconfig側を編集してください。
+- `ANTHROPIC_MODEL` — Claude triageモデルの上書き。優先順位はタスク引数 `model` → `account.ai.anthropicModel` → この変数 → `claude-haiku-5-5` です。`SNS Trend Intelligence` workflowにだけ渡します。
 - `SNS_COMMAND_ADMINS` — 手動workflowの追加操作許可ユーザー、カンマ区切り。各操作系workflowのActor authorization stepが`github.actor`をこのリストとrepository ownerに照合し、一致しなければ実行を拒否します（approval Issueの`approved` labelは現在operatorの目印用に残るだけの表示専用ラベルで、どのworkflowもlabelでは判定しません）。**repositoryをOrganization配下へ移す場合は必須です** — `publish.yml`は`github.actor`を`github.repository_owner`と比較するため、org配下では個人アカウントが一致することはありません。
 - `APPROVAL_MAX_AGE_DAYS` — approval Issueの自動失効日数（既定7）
 
