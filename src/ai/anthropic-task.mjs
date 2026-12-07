@@ -1,71 +1,19 @@
 import { consumeUsage } from '../ops/budget.mjs';
 import { parseJsonText } from '../lib/openai.mjs';
+import { anthropicApiKey, sanitizeSchema, validateAgainstSchema, __test as anthropicLibTest } from '../lib/anthropic.mjs';
 
 const ANTHROPIC_BASE = 'https://api.anthropic.com';
-const ANTHROPIC_VERSION = '2026-10-21';
+const ANTHROPIC_VERSION = anthropicLibTest.ANTHROPIC_VERSION;
 const DEFAULT_MODEL = 'claude-haiku-5-5';
-// Anthropic's structured-output JSON Schema support does not accept these constraint keywords.
-// They are removed from the schema sent to the API and enforced locally after parsing instead, so
-// callers keep the same contract they have with the strict OpenAI/Groq paths.
-const UNSUPPORTED_SCHEMA_KEYS = new Set(['maxItems', 'minimum', 'maximum']);
 
-function apiKey() {
-  const key = process.env.ANTHROPIC_API_KEY;
-  if (!key) {
-    const error = new Error('Missing ANTHROPIC_API_KEY.');
-    error.code = 'ANTHROPIC_KEY_MISSING';
-    throw error;
-  }
-  return key;
-}
+// The key check and the structured-output schema helpers (strip unsupported constraint keywords
+// before sending, enforce them locally after parsing) are shared with the generation path in
+// src/lib/anthropic.mjs; this module keeps only the cheap-task specifics (Haiku default, the
+// per-task budget operation name, no dry-run preview bucket).
+const apiKey = anthropicApiKey;
 
 function resolveModel(account, model) {
   return model || account?.ai?.anthropicModel || process.env.ANTHROPIC_MODEL || DEFAULT_MODEL;
-}
-
-function sanitizeSchema(value) {
-  if (Array.isArray(value)) return value.map((entry) => sanitizeSchema(entry));
-  if (!value || typeof value !== 'object') return value;
-  const result = {};
-  for (const [key, entry] of Object.entries(value)) {
-    if (UNSUPPORTED_SCHEMA_KEYS.has(key)) continue;
-    result[key] = sanitizeSchema(entry);
-  }
-  return result;
-}
-
-function schemaValidationError(message, path) {
-  const error = new Error(`Anthropic response failed schema validation at ${path}: ${message}`);
-  error.code = 'ANTHROPIC_SCHEMA_VALIDATION';
-  error.path = path;
-  return error;
-}
-
-function validateAgainstSchema(value, schema, path = '$') {
-  if (!schema || typeof schema !== 'object') return;
-
-  if (typeof value === 'number') {
-    if (schema.minimum != null && value < schema.minimum) {
-      throw schemaValidationError(`value ${value} is below minimum ${schema.minimum}`, path);
-    }
-    if (schema.maximum != null && value > schema.maximum) {
-      throw schemaValidationError(`value ${value} is above maximum ${schema.maximum}`, path);
-    }
-  }
-
-  if (Array.isArray(value)) {
-    if (schema.maxItems != null && value.length > schema.maxItems) {
-      throw schemaValidationError(`array has ${value.length} items, above maxItems ${schema.maxItems}`, path);
-    }
-    if (schema.items) value.forEach((entry, index) => validateAgainstSchema(entry, schema.items, `${path}[${index}]`));
-    return;
-  }
-
-  if (value && typeof value === 'object' && schema.properties && typeof schema.properties === 'object') {
-    for (const [key, propertySchema] of Object.entries(schema.properties)) {
-      if (Object.hasOwn(value, key)) validateAgainstSchema(value[key], propertySchema, `${path}.${key}`);
-    }
-  }
 }
 
 function responseText(parsed) {

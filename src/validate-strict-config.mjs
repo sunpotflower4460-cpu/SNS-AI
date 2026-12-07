@@ -97,6 +97,9 @@ export function validateStrictConfig(config) {
       if (naturalization.model != null && typeof naturalization.model !== 'string') {
         errors.push(`${id}: generation.naturalization.model must be a string`);
       }
+      if (naturalization.provider != null && typeof naturalization.provider !== 'string') {
+        errors.push(`${id}: generation.naturalization.provider must be a string`);
+      }
     }
 
     const safety = merged(config, account, 'safety');
@@ -152,11 +155,13 @@ export function validateStrictConfig(config) {
     if (ai.openaiTriageModel != null && typeof ai.openaiTriageModel !== 'string') errors.push(`${id}: ai.openaiTriageModel must be a string`);
     if (ai.anthropicModel != null && typeof ai.anthropicModel !== 'string') errors.push(`${id}: ai.anthropicModel must be a string`);
     // Anthropic has its own paid API surface, so selecting it anywhere (account-wide providers, a
-    // per-task provider list, or a router tier) without a daily cap would silently opt the account
-    // into uncapped Claude spend. Require the cap explicitly instead of inheriting that risk.
+    // per-task provider list, a router tier, or the naturalization deep review) without a daily cap
+    // would silently opt the account into uncapped Claude spend. Require the cap explicitly
+    // instead of inheriting that risk.
     const providerLists = [ai.providers, ...Object.values(ai.tasks && typeof ai.tasks === 'object' ? ai.tasks : {}).map((task) => task?.providers)];
     const anthropicSelected = providerLists.some((list) => Array.isArray(list) && list.includes('anthropic'))
-      || Object.values(ai.router && typeof ai.router === 'object' ? ai.router : {}).some((route) => route?.provider === 'anthropic');
+      || Object.values(ai.router && typeof ai.router === 'object' ? ai.router : {}).some((route) => route?.provider === 'anthropic')
+      || generation.naturalization?.provider === 'anthropic';
     if (budgets.enabled !== false && anthropicSelected && budgets.anthropicCallsPerDay == null) {
       errors.push(`${id}: budgets.anthropicCallsPerDay is required when Anthropic is selected`);
     }
