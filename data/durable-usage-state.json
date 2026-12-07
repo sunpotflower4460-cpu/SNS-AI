@@ -16,9 +16,10 @@
     "music-tools-x::dry-run-preview": {
       "localDate": "2026-12-07",
       "counts": {
-        "openai": 1
+        "openai": 1,
+        "webSearch": 1
       }
     }
   },
-  "updatedAt": "2026-12-07T00:11:58.599Z"
+  "updatedAt": "2026-12-07T00:12:00.195Z"
 }
