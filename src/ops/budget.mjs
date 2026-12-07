@@ -13,7 +13,8 @@ const LIMIT_KEYS = {
   media: 'mediaCallsPerDay',
   image: 'imageGenerationsPerDay',
   video: 'videoGenerationsPerDay',
-  groq: 'groqCallsPerDay'
+  groq: 'groqCallsPerDay',
+  anthropic: 'anthropicCallsPerDay'
 };
 let mutationQueue = Promise.resolve();
 
