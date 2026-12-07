@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-16T13:47:09.326Z",
+  "generatedAt": "2026-12-07T03:31:55.489Z",
   "policies": {
     "x": null,
     "instagram": null
@@ -11,14 +11,14 @@
       "mode": "approval",
       "postCount": 10,
       "lastPost": {
-        "at": "2026-11-16T11:18:37.518Z",
+        "at": "2026-12-07T00:32:21.557Z",
         "account": "music-tools-x",
         "platform": "x",
         "status": "published",
         "source": "manual",
-        "slotId": "music-tools-x:workflow:43856574140",
-        "text": "欲しいエフェクトを言葉で説明し、DAW内で形にする。Amorphは楽器・エフェクト・MIDIツールを作れる無料プラグインです。定番音源の置き換えというより、自分用の小さな道具を試作したい人向け。公開ベータなので、完成品を求める人は様子見でも。",
-        "mediaUrl": "https://artistsindsp.com/wp-content/uploads/2026/10/og-card.png",
+        "slotId": "music-tools-x:workflow:47723041616",
+        "text": "MPE鍵盤の指の動きを、音の表情に変えたい人へ。無料のPresslingは、押し込み・音ごとのピッチ移動・音色変化に対応する音源。通常の鍵盤でも鳴らせますが、強みを活かすならMPE対応鍵盤向け。無料で10音色入り。",
+        "mediaUrl": "https://www.mpesynth.com/images/pressling/pressling-browser-lemon-code-cadenas-2x.png",
         "mediaType": "image",
         "mediaAltText": null,
         "mediaQa": null,
@@ -27,7 +27,7 @@
           "kind": "organic",
           "paidPartnership": false
         },
-        "providerPostId": "2122288223300747504",
+        "providerPostId": "2129735730033246525",
         "ai": null,
         "features": null,
         "rationale": null,
@@ -35,7 +35,7 @@
         "selectionMode": null,
         "experiment": null,
         "sources": [],
-        "textHash": "8f1640aaca03d88a7edd"
+        "textHash": "f95bb0ad5369b20fce38"
       },
       "bestRecent": null,
       "strategy": {
@@ -273,7 +273,7 @@
         },
         "publish": {
           "failures": 0,
-          "lastSuccess": "2026-11-16T11:18:37.520Z",
+          "lastSuccess": "2026-12-07T00:32:21.560Z",
           "openUntil": null,
           "lastError": null,
           "open": false
@@ -282,10 +282,11 @@
           "open": false
         },
         "research": {
-          "failures": 0,
+          "failures": 1,
+          "lastFailure": "2026-12-07T03:31:55.400Z",
           "lastSuccess": "2026-11-16T13:47:09.226Z",
+          "lastError": "Anthropic response was truncated by max_tokens.",
           "openUntil": null,
-          "lastError": null,
           "open": false
         }
       },
@@ -294,7 +295,7 @@
       },
       "recentMediaQa": [],
       "usageToday": {
-        "openai": 1,
+        "openai": 0,
         "webSearch": 0,
         "media": 0,
         "image": 0,
@@ -307,15 +308,35 @@
         "mediaCallsPerDay": 60,
         "imageGenerationsPerDay": 10,
         "videoGenerationsPerDay": 4,
-        "groqCallsPerDay": 300
+        "groqCallsPerDay": 300,
+        "anthropicCallsPerDay": 300
       },
       "recentErrors": [
         {
-          "at": "2026-11-15T00:13:59.592Z",
+          "at": "2026-12-07T03:31:55.400Z",
+          "schemaVersion": 1,
+          "account": "music-tools-x",
+          "stage": "trend-error",
+          "code": "ANTHROPIC_TRUNCATED",
+          "error": "Anthropic response was truncated by max_tokens."
+        },
+        {
+          "at": "2026-12-06T11:12:34.357Z",
           "schemaVersion": 1,
           "account": "music-tools-x",
           "stage": "autopilot-error",
-          "slotId": "music-tools-x:manual:2026-11-15T00:11",
+          "slotId": "music-tools-x:manual:2026-12-06T11:10",
+          "code": null,
+          "error": "AI response was not valid JSON.",
+          "qa": null,
+          "dryRun": true
+        },
+        {
+          "at": "2026-12-06T00:18:28.721Z",
+          "schemaVersion": 1,
+          "account": "music-tools-x",
+          "stage": "autopilot-error",
+          "slotId": "music-tools-x:manual:2026-12-06T00:15",
           "code": null,
           "error": "AI response was not valid JSON.",
           "qa": null,

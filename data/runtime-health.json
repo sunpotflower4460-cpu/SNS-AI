@@ -7,10 +7,11 @@
       "lastError": null
     },
     "music-tools-x:research": {
-      "failures": 0,
+      "failures": 1,
+      "lastFailure": "2026-12-07T03:31:55.400Z",
       "lastSuccess": "2026-11-16T13:47:09.226Z",
-      "openUntil": null,
-      "lastError": null
+      "lastError": "Anthropic response was truncated by max_tokens.",
+      "openUntil": null
     }
   }
 }
