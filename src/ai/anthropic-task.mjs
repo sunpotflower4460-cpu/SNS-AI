@@ -89,7 +89,7 @@ export async function runAnthropicTask(accountId, account, task, { system, user,
 
   const body = {
     model: resolveModel(account, model),
-    max_tokens: Number(maxOutputTokens || 1200),
+    max_tokens: Number(maxOutputTokens || 4096),
     system: String(system || ''),
     messages: [{ role: 'user', content: String(user || '') }]
   };
