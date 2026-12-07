@@ -3,7 +3,7 @@ import { platformTextLimit, validateDraftText, xWeightedLength } from './safety.
 import { rankCandidates, shouldExplore } from './strategy-rank.mjs';
 import { consumeUsage } from '../ops/budget.mjs';
 import { resolveGenerationModel, resolveRoute } from '../ai/router.mjs';
-import { anthropicGenerationRequest, validateAgainstSchema } from './anthropic.mjs';
+import { anthropicGenerationRequest, resolveAnthropicGenerationModel, validateAgainstSchema } from './anthropic.mjs';
 
 const OPENAI_BASE = 'https://api.openai.com/v1';
 export const PROMPT_VERSION = 'sns-ai-2026-08-v3';
@@ -199,7 +199,10 @@ async function requestAndParseAnthropic({ model, system, user, schema, maxOutput
   const text = await anthropicGenerationRequest({ model, system, user, schema, maxOutputTokens }, meta);
   const parsed = parseJsonText(text);
   if (schema) validateAgainstSchema(parsed, schema);
-  return { ...parsed, citations: [] };
+  // The transport resolves the model it actually calls (a route without a Claude model id falls
+  // through to the account's configured Claude model); report THAT model, not the caller's
+  // placeholder, so persisted generation records identify what really produced the text.
+  return { ...parsed, citations: [], transportModel: resolveAnthropicGenerationModel(meta.account, model) };
 }
 
 async function responseJson({ model, system, user, webSearch = false, schema = CANDIDATE_SCHEMA, name = 'social_output', accountId, account, operation, dryRun = false, provider = 'openai', openaiModel }) {
@@ -451,7 +454,7 @@ export async function generatePost(accountId, account, history = [], context = {
       // Anthropic route served with web search (or with the key not yet wired into the workflow)
       // ran on OpenAI with the account's OpenAI generation model, and the audit trail should say so.
       const transportProvider = generated.transportProvider || route.provider || 'openai';
-      const effectiveModel = transportProvider === 'anthropic' ? model : (route.provider === 'anthropic' ? (account.generation?.model || process.env.OPENAI_MODEL || 'gpt-5') : model);
+      const effectiveModel = transportProvider === 'anthropic' ? (generated.transportModel || model) : (route.provider === 'anthropic' ? (account.generation?.model || process.env.OPENAI_MODEL || 'gpt-5') : model);
       return { text: winner.text, mediaPrompt: String(winner.mediaPrompt || ''), rationale: String(winner.rationale || ''),
         // The linkRequired/linkPurpose stamp is what lets the appended URL survive the downstream
         // link gates (editorial guards + link-gate) under the account's linkPolicy; canonicalUrl is

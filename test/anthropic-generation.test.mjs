@@ -94,6 +94,37 @@ test('generatePost serves an Anthropic route through the Messages API with a san
   }
 });
 
+test('generatePost reports the Claude model the transport actually resolved when the route names none', async () => {
+  const env = saveEnv('ANTHROPIC_API_KEY', 'ANTHROPIC_MODEL');
+  process.env.ANTHROPIC_API_KEY = 'test-anthropic-key';
+  delete process.env.ANTHROPIC_MODEL;
+  const previousFetch = globalThis.fetch;
+  const usageBefore = await snap(USAGE_STATE);
+  const jsonlBefore = await snap(USAGE_FILE);
+  try {
+    let seenBody = null;
+    globalThis.fetch = async (url, options = {}) => {
+      assert.equal(String(url), 'https://api.anthropic.com/v1/messages');
+      seenBody = JSON.parse(String(options.body));
+      return anthropicResponse({ candidates: [candidateFixture('Model reporting follows the transport.')] });
+    };
+    const account = generationAccount({ ai: { anthropicModel: 'claude-haiku-5-5' } });
+    // Route with a provider but no model: resolveGenerationModel fills the placeholder with the
+    // OpenAI generation model, and the audit fields must NOT report that placeholder - the
+    // transport actually called the account's configured Claude model.
+    const result = await generatePost('anthropic-gen-x', account, [], { route: { tier: 'high', provider: 'anthropic', reasons: [] } });
+    assert.equal(seenBody.model, 'claude-haiku-5-5');
+    assert.equal(result.model, 'claude-haiku-5-5');
+    assert.equal(result.route.model, 'claude-haiku-5-5');
+    assert.equal(result.route.effectiveProvider, 'anthropic');
+  } finally {
+    globalThis.fetch = previousFetch;
+    restoreEnv(env);
+    await restoreFile(USAGE_STATE, usageBefore);
+    await restoreFile(USAGE_FILE, jsonlBefore);
+  }
+});
+
 test('generatePost falls back to OpenAI when the Anthropic key is missing, without consuming Anthropic budget', async () => {
   const env = saveEnv('ANTHROPIC_API_KEY', 'OPENAI_API_KEY');
   delete process.env.ANTHROPIC_API_KEY;
