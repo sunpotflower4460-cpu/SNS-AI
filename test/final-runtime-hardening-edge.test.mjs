@@ -13,6 +13,41 @@ test('strict config reports malformed media URL collections instead of throwing 
   assert.equal(errors.some((value) => value.includes('media.urls must be an array')), true);
 });
 
+test('strict config requires an Anthropic daily cap when Anthropic is selected for a task', () => {
+  const missingCap = validateStrictConfig({
+    defaults: { budgets: { enabled: true }, ai: { providers: ['groq', 'openai'] } },
+    accounts: {
+      demo: {
+        platform: 'x',
+        enabled: false,
+        mode: 'pause',
+        ai: { anthropicModel: 'claude-haiku-5-5', tasks: { 'research-triage': { providers: ['anthropic'] } } }
+      }
+    }
+  });
+  assert.equal(missingCap.some((value) => value.includes('budgets.anthropicCallsPerDay is required when Anthropic is selected')), true);
+
+  const withCap = validateStrictConfig({
+    defaults: { budgets: { enabled: true }, ai: { providers: ['groq', 'openai'] } },
+    accounts: {
+      demo: {
+        platform: 'x',
+        enabled: false,
+        mode: 'pause',
+        budgets: { anthropicCallsPerDay: 300 },
+        ai: { anthropicModel: 'claude-haiku-5-5', tasks: { 'research-triage': { providers: ['anthropic'] } } }
+      }
+    }
+  });
+  assert.equal(withCap.some((value) => value.includes('budgets.anthropicCallsPerDay is required when Anthropic is selected')), false);
+
+  const badModel = validateStrictConfig({
+    defaults: { budgets: { enabled: true } },
+    accounts: { demo: { platform: 'x', enabled: false, mode: 'pause', ai: { anthropicModel: 42 } } }
+  });
+  assert.equal(badModel.some((value) => value.includes('ai.anthropicModel must be a string')), true);
+});
+
 test('durable published replay refuses an account or platform identity mismatch before touching bookkeeping', async () => {
   await assert.rejects(
     publishTest.reconcilePublishedReplay(
