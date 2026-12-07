@@ -84,7 +84,7 @@ and is evaluated again.
 ## Cheap AI triage (Tier 2)
 
 `src/research/triage.mjs` scores fresh candidates through `src/ai/provider.mjs`, which tries providers in
-order (Groq by default, OpenAI as fallback) and asks for `relevance`, `novelty`, `usefulness`, `priceValue`,
+order (Groq by default, OpenAI as fallback, Anthropic when explicitly configured per task) and asks for `relevance`, `novelty`, `usefulness`, `priceValue`,
 `newsworthiness`, `japanNovelty`, `audienceFit`, `confidence`, and `risk` — never inventing a price, date,
 feature, or fact not present in the fetched title/summary. The result is shaped identically to the existing
 OpenAI Web Search trend brief (`summary`, `items`, `citations`), so ranking, persistence, and downstream
@@ -101,7 +101,7 @@ If `research.directFetch` is not `true` for an account, or direct fetch produced
 Search-based `generateTrendBrief()` exactly as before. This is a fallback, not the default entry point —
 Web Search is never called first for a `directFetch: true` account.
 
-## Groq / OpenAI provider abstraction
+## Groq / OpenAI / Anthropic provider abstraction
 
 - `src/ai/provider.mjs` — chooses providers per account/task (`account.ai.providers`,
   `account.ai.tasks.<task>.providers`), falls forward on failure (missing key, exhausted budget,
@@ -112,9 +112,24 @@ Web Search is never called first for a `directFetch: true` account.
 - `src/ai/openai-task.mjs` — the OpenAI-side implementation of the same cheap-task interface, reusing
   `src/lib/openai.mjs`'s existing transport (so budget consumption/retries stay identical to every other
   OpenAI call in this repository) with a smaller/cheaper model (`gpt-5-mini` by default).
+- `src/ai/anthropic-task.mjs` — the Anthropic-side implementation of the same cheap-task interface
+  (Phase 1: research triage only). It calls the Messages API (`POST /v1/messages`,
+  `anthropic-version: 2026-10-21`) with fetch and no SDK, budgeted under its own
+  `budgets.anthropicCallsPerDay` limit and `'anthropic'` usage kind. Model resolution is task argument
+  → `account.ai.anthropicModel` → `ANTHROPIC_MODEL` → `claude-haiku-5-5`. Structured output uses
+  `output_config.format`; schema keywords Anthropic does not support (`maxItems`, `minimum`,
+  `maximum`) are stripped from the sent schema and validated locally after parsing. Refusals and
+  `max_tokens` truncation are provider failures, so the normal fall-forward behavior applies.
 - `GROQ_API_KEY` is entirely optional. Missing it, or any Groq failure, falls forward to OpenAI —
   **OpenAI-only configurations keep working exactly as before.** OpenAI integration itself
-  (`src/lib/openai.mjs generatePost/generateTrendBrief/moderateText`) is unmodified; Groq is additive.
+  (`src/lib/openai.mjs generatePost/generateTrendBrief/moderateText`) is unmodified; Groq and
+  Anthropic are additive.
+- `ANTHROPIC_API_KEY` is injected only into the `SNS Trend Intelligence` workflow in Phase 1.
+  Selecting Anthropic for a budget-enabled account requires `budgets.anthropicCallsPerDay`;
+  `npm run validate` rejects the config when the cap is missing. As a Phase 1 trial,
+  `music-tools-x`'s `ai.tasks.research-triage.providers` is set to `["anthropic"]` in this change so
+  the Claude path can be measured in isolation before any wider rollout; its main generation router
+  remains OpenAI.
 
 High-quality final post generation (`generatePost()` in `src/lib/openai.mjs`) is unchanged and still goes
 through OpenAI's Responses API — this pipeline only changes what feeds the *research/trend* step that
@@ -144,5 +159,5 @@ all zeros; fill in real tier pricing to get a meaningful estimate). None of this
 - It does not apply for or register any affiliate program. `src/research/link-policy.mjs`'s
   `resolveLinkUrl()` only *prepares* an official-URL/affiliate-URL switch for a future, separate rollout;
   affiliate monetization stays `enabled: false` for `music-tools-x`.
-- It does not remove or replace OpenAI. Groq is an additional, optional, cheaper provider for
-  triage-style tasks only.
+- It does not remove or replace OpenAI. Groq and Anthropic are additional, optional providers for
+  triage-style tasks only; post generation, Moderation, and Web Search stay on OpenAI.
