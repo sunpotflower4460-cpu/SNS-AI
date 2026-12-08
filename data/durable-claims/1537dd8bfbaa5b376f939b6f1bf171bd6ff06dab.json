@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:47999093236",
+  "status": "published",
+  "createdAt": "2026-12-08T06:03:48.052Z",
+  "updatedAt": "2026-12-08T06:03:49.116Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "和音の中の一音だけ直したい人へ。無料のオープンソース「PitchNet」は、ボーカル以外の和音でも個々の音のピッチを直せるとされるツールです。AIリシンセシスを使う手法とのこと。音質や対応範囲は未検証なので、まず試してから判断を。",
+  "textHash": "af8e03ccc9ca396fa138",
+  "mediaUrl": "https://raw.githubusercontent.com/SessionLoops/PitchNet/master/docs/manual/images/main-window.jpg",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2130181532719464906",
+  "publishedAt": "2026-12-08T06:03:49.115Z"
+}
