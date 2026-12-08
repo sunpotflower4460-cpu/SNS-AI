@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:48182467649",
+  "status": "published",
+  "createdAt": "2026-12-08T23:01:35.722Z",
+  "updatedAt": "2026-12-08T23:01:37.315Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "無料で人気のTyrell N6に、上位版Tyrell Proが発表されたと記載されています。公開ベータは12月中旬の予定とのこと。価格や機能はまだ未確定なので断定はできません。N6で足りている人は、正式な内容を見てから判断でも遅くないかも。",
+  "textHash": "512b70fa24f918dab429",
+  "mediaUrl": "https://u-he.com/assets/images/uhe-photo-homepage-splash-tyrellpro-soon-1385x630px.jpg",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2130437671059063250",
+  "publishedAt": "2026-12-08T23:01:37.314Z"
+}
