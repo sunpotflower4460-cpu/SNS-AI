@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:48425589075",
+  "status": "published",
+  "createdAt": "2026-12-09T22:57:30.285Z",
+  "updatedAt": "2026-12-09T22:57:31.673Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "ブレイクビーツを切り刻んで組み替えたい人へ。Infinite Digitsの「NEMABREAK」は、サンプルを崩しながら再構成するマングラー。無料の3ソース版があるとのことなので、既存のスライス系ツールと役割が被るかは、無料版で確かめると分かりやすそうです。",
+  "textHash": "f69442ead355f605695e",
+  "mediaUrl": "https://nemabreak.com/static/core/social/nemabreak-workspace-1920.4e7d51879f64.webp",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2130799028333879588",
+  "publishedAt": "2026-12-09T22:57:31.672Z"
+}
