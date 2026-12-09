@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:48243070681",
+  "status": "published",
+  "createdAt": "2026-12-09T06:21:26.999Z",
+  "updatedAt": "2026-12-09T06:21:30.024Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "似たプラグインを何本も持つ人向けの無料解析アプリ「OD Examer」。複数のプラグインの特性をグラフで並べて比べられます。利用にはニュースレター登録が必要とのこと。買い足し前に違いを確かめたい人向け。好みで選ぶ作りなら不要かも。",
+  "textHash": "78d5be78f9d06644f69e",
+  "mediaUrl": "https://docs.ohlhorstdigital.com/img/manuals/examer/examer_main.webp?v=124-102-full",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2130548369638699343",
+  "publishedAt": "2026-12-09T06:21:30.023Z"
+}
