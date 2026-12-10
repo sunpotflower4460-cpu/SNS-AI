@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:48485158209",
+  "status": "published",
+  "createdAt": "2026-12-10T06:10:16.489Z",
+  "updatedAt": "2026-12-10T06:10:17.766Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "サチュレーターを何本も持っている人ほど、買い足す前に確かめたい一本。fedDSPのBOROZは、並列でサチュレーションとコンプを重ねる無料プラグインです。記事ではmacOS/Windows対応とされています。既存の歪み系で足りているなら、今は見送りでも。",
+  "textHash": "f12cb31e958a4d513390",
+  "mediaUrl": "https://feddsp.com/assets/img-opt/lPkIDLY_7I-1600.webp",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2130907938386514293",
+  "publishedAt": "2026-12-10T06:10:17.765Z"
+}
