@@ -23,6 +23,7 @@ on:
       - SNS Live Preflight
       - SNS Maintenance
       - SNS Copy Drafts
+      - SNS Article Drafts
       - SNS-AI CI
     types: [completed]
 
