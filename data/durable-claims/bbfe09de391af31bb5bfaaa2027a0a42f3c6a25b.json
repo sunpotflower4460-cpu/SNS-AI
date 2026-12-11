@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:48889717976",
+  "status": "published",
+  "createdAt": "2026-12-11T22:31:21.653Z",
+  "updatedAt": "2026-12-11T22:31:23.151Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "プラグインの挙動を数字で比べたいとき、Acustica AudioのVISTAが候補になりそうです。無料の測定アプリとして公開されたとのこと。周波数特性や歪みを見られるので、似た製品の差を確かめたい人向けです。音の好みを決める道具ではありません。",
+  "textHash": "0fdd9be60f4058522971",
+  "mediaUrl": "https://cms.acustica-audio.com/assets/products/_1200xAUTO_fit_center-center_82_none/343502/Screenshot-2026-12-01-123252.webp",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2131517225211228619",
+  "publishedAt": "2026-12-11T22:31:23.150Z"
+}
