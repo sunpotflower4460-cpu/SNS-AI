@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:48727337060",
+  "status": "published",
+  "createdAt": "2026-12-11T06:19:14.750Z",
+  "updatedAt": "2026-12-11T06:19:15.749Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "音像の前後や広がりを、低価格で足したい人へ。EVA InstrumentsのNearizer FX、Upsizer FX、Virtual Stage FXは、記事では各9ドルと記載された空間系エフェクト。手持ちのリバーブやステレオ系で足りているなら、今は見送りでも。",
+  "textHash": "31f23bdfa2bcf8f8b567",
+  "mediaUrl": "https://evainstruments.com/wp-content/uploads/2026/08/nearizer-screenshot-wp.webp",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2131272582859002008",
+  "publishedAt": "2026-12-11T06:19:15.748Z"
+}
