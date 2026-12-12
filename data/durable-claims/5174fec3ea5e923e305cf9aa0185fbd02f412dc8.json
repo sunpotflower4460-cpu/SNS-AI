@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:48939906740",
+  "status": "published",
+  "createdAt": "2026-12-12T06:08:08.387Z",
+  "updatedAt": "2026-12-12T06:08:09.541Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "ドラム音源を増やす前に、無料で試せる一本。Form & FrequencyのMY DRUM CORE Liteは、アコースティックキット1つ入りの無料版と記事で紹介されています。大型サンプラーを使わず鳴らしたい人向け。手持ちのドラム音源で足りるなら、今は見送りでも。",
+  "textHash": "48e37bf12b5924c48e48",
+  "mediaUrl": "https://www.formandfrequency.com/media/player-mixer.jpg",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2131632176068247762",
+  "publishedAt": "2026-12-12T06:08:09.540Z"
+}
