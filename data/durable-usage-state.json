@@ -18,9 +18,9 @@
       "counts": {
         "openai": 1,
         "webSearch": 1,
-        "anthropic": 1
+        "anthropic": 2
       }
     }
   },
-  "updatedAt": "2026-12-12T22:21:58.416Z"
+  "updatedAt": "2026-12-12T22:22:24.645Z"
 }
