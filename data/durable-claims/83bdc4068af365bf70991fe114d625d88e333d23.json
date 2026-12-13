@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:49175230708",
+  "status": "published",
+  "createdAt": "2026-12-13T22:53:29.904Z",
+  "updatedAt": "2026-12-13T22:53:31.322Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "ホリデーセールで、Soundtoysの個別版（記事では$39から）とバンドル（記事では$299）が並ぶ。セールは数週間限定とのみ記載。既に一部持っているなら、まとめ買いより欲しい一本だけで判断を。全部を揃える必要はありません。",
+  "textHash": "a190b9a130a334ce8c81",
+  "mediaUrl": "https://www.soundtoys.com/wp-content/uploads/Effect_Rack_Small-1600x976.png",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2132247572060193185",
+  "publishedAt": "2026-12-13T22:53:31.321Z"
+}
