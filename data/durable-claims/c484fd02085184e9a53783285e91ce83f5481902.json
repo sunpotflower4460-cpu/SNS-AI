@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:49077628087",
+  "status": "published",
+  "createdAt": "2026-12-13T06:38:10.542Z",
+  "updatedAt": "2026-12-13T06:38:12.297Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "既にリバーブを何個も持つ人向けに、2B Played MusicのSlimVerb 2が、記事ではプロモーションコードで無料になっていると紹介されています。通常€59.99。コードの有効期限は記事からは確認できないので、入手前に公式ページで条件を確かめて。今あるリバーブで十分なら見送りで。",
+  "textHash": "963f363dba9b90b22b19",
+  "mediaUrl": "https://2bplayed.com/wp-content/uploads/2026/09/SlimVerb2-Product-Cart-2B-Played-Music.png",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2132002125060153596",
+  "publishedAt": "2026-12-13T06:38:12.296Z"
+}
