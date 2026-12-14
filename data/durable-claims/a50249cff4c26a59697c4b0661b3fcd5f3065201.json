@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:49226406093",
+  "status": "published",
+  "createdAt": "2026-12-14T06:22:16.056Z",
+  "updatedAt": "2026-12-14T06:22:17.138Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "90年代のROMplerを再現するとされる無料音源「Jade」。記事では、macOS/Windows/Linux向けに配布開始とのこと。ただし機種名の表記が記事内で揺れているため、対象機種は公式ページで確認を。ROMplerの音色が欲しい人向け。既存の音源で足りるなら見送りで。",
+  "textHash": "3df2917ccdf44b248f87",
+  "mediaUrl": "https://theusualsuspects.io/images/pages/jade/jade-main.webp",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2132360507239842112",
+  "publishedAt": "2026-12-14T06:22:17.136Z"
+}
