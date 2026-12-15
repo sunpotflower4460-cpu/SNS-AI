@@ -17,9 +17,10 @@
       "localDate": "2026-12-16",
       "counts": {
         "openai": 1,
-        "webSearch": 1
+        "webSearch": 1,
+        "anthropic": 1
       }
     }
   },
-  "updatedAt": "2026-12-15T21:58:54.297Z"
+  "updatedAt": "2026-12-15T21:59:00.776Z"
 }
