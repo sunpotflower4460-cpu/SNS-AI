@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:50286832612",
+  "status": "published",
+  "createdAt": "2026-12-18T11:34:50.298Z",
+  "updatedAt": "2026-12-18T11:34:52.124Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "ボーカルの行末だけエコーをかけたい人へ。13x AudioのTHROWBACKは、歌のラインの終わりを検知して最後の単語だけをディレイへ送る無料プラグイン。エコーは5種、プリセット34。アカウント登録も不要です。行全体に残響感が欲しい人やAAX必須の人は対象外。",
+  "textHash": "b6896e981621e9d21af0",
+  "mediaUrl": "https://13x.audio/_next/image?url=%2Fshots%2Fthrowback%2Fpanel.webp&w=3840&q=75&dpl=dpl_Euj74BZEg8BKwGS8FWVKquCLiAmk",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2133888722399850549",
+  "publishedAt": "2026-12-18T11:34:52.122Z"
+}
