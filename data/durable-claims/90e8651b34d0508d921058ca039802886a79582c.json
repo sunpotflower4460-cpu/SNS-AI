@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:50480693384",
+  "status": "published",
+  "createdAt": "2026-12-19T11:16:28.799Z",
+  "updatedAt": "2026-12-19T11:16:30.717Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "スマホだと低音が消える人へ。LiveNow AudioのBASSSは、低域に倍音を足して小さいスピーカーでも低音が分かるようにするマスタリング用プラグイン。モジュール10個は並べ替え可能。通常€49が12月31日まで無料、ライセンスは期限なし。遅延235msでライブ監視には不向き。Intel Mac・AAXは対象外。",
+  "textHash": "4c8542e225e31ce8e1fe",
+  "mediaUrl": "https://livenowaudio.com/basss/media/main.jpg",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2134246490985963778",
+  "publishedAt": "2026-12-19T11:16:30.716Z"
+}
