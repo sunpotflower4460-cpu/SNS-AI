@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:50417330685",
+  "status": "published",
+  "createdAt": "2026-12-19T00:21:07.501Z",
+  "updatedAt": "2026-12-19T00:21:09.281Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "歌いながらピッチ補正を聴きたい人へ。Universal AudioのTopline Vocal Tuneは、歌声をほぼゼロレイテンシーでリアルタイム補正するプラグイン。自然な補正からハードチューンまで対応、UAハードウェアなしでも使えます。通常$99が12月31日まで無料。補正系が足りている人は急がなくてよさそう。",
+  "textHash": "70b7c2fffa8e312541e6",
+  "mediaUrl": "https://www.uaudio.com/cdn/shop/files/uad-topline-vocal-tune-gallery-1-v2.png",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2134081562962723159",
+  "publishedAt": "2026-12-19T00:21:09.280Z"
+}
