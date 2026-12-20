@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:50617965821",
+  "status": "published",
+  "createdAt": "2026-12-20T11:15:37.321Z",
+  "updatedAt": "2026-12-20T11:15:38.566Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "今週の無料プラグインまとめ ・Blink（Mercurial Tones）— ミックスをMIDI化、12月25日まで無料、採譜する人向け ・Topline Vocal Tune（Universal Audio）— 歌いながら補正、12月31日まで無料 ・BASSS（LiveNow Audio）— 低音をスマホで聴かせる、12月31日まで無料 定番で足りるなら追加は不要。",
+  "textHash": "3faeaafd3b4fc975e467",
+  "mediaUrl": "https://shop.mercurialtones.com/cdn/shop/t/26/assets/blink-result.jpg?v=69603834138069258921797180670",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2134608660026577252",
+  "publishedAt": "2026-12-20T11:15:38.566Z"
+}
