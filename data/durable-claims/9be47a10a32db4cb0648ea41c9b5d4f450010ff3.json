@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:50699734334",
+  "status": "published",
+  "createdAt": "2026-12-21T00:16:44.050Z",
+  "updatedAt": "2026-12-21T00:16:45.899Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "シンセの音に動きがほしい人へ。Rast SoundのMad Filter 2は、アナログ系フィルターをFlow／Stepなど5種の動きで自動で揺らせるプラグイン。Stepではリズムも描けます。通常€79がクリスマスの3週間無料。静的なフィルターで足りるなら急がなくてよさそう。",
+  "textHash": "ea3d51141e68133fbbdd",
+  "mediaUrl": "https://dl.dropboxusercontent.com/scl/fi/ipecge2qh4yc6jg4pr8sg/mad-filter-2-451449-hero-ba1eb4238ac4e1862c5007212151583c0b423ea1b73501974e397604833fcd0b.jpg?rlkey=3devqupm9gp15gb848bg8en9f&raw=1",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2134805235453280714",
+  "publishedAt": "2026-12-21T00:16:45.898Z"
+}
