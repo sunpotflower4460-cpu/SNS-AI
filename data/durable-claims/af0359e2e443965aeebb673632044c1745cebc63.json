@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:50792357799",
+  "status": "published",
+  "createdAt": "2026-12-21T11:39:07.971Z",
+  "updatedAt": "2026-12-21T11:39:09.097Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "キックやスネアのピークだけ抑えたい人へ。NovoNotesのSnapClip Standardはレイテンシー0のクリッパーで、グラフでソフトニーのカーブを描きながら波形で削れ具合を確認できます。最大16倍オーバーサンプリングとADAA付き。通常$19が1月3日まで無料。多機能さが要る人は上位Pro向きです。",
+  "textHash": "b5ead2aab2dd3526f3f6",
+  "mediaUrl": "https://novo-notes.com/_next/image?url=%2Fsnapclip%2Fsnapclip-1.1.1.png&w=1920&q=75",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2134976964058284437",
+  "publishedAt": "2026-12-21T11:39:09.096Z"
+}
