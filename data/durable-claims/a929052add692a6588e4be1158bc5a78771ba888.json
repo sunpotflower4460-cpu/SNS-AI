@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:51042974034",
+  "status": "published",
+  "createdAt": "2026-12-22T11:13:37.198Z",
+  "updatedAt": "2026-12-22T11:13:39.114Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "ヒスや部屋鳴りを帯域ごとに消したい人へ。BLEASSのSpectral Gateは、音を細かい周波数帯に分け、しきい値を超えた帯域だけを通す無料プラグイン。強くかけるとパッドがガラス質に、リードがロボットっぽくもなります。今後も無料と公式が明記。普通のノイズ除去で足りるなら急がなくてよさそう。",
+  "textHash": "d873ceab080715531639",
+  "mediaUrl": "https://www.bleass.com/wp-content/uploads/2026/12/02-grinder-delta-cuts.png",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2135332933338640436",
+  "publishedAt": "2026-12-22T11:13:39.113Z"
+}
