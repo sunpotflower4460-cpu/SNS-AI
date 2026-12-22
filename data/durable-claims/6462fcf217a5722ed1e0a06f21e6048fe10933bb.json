@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:50935300395",
+  "status": "published",
+  "createdAt": "2026-12-22T00:28:47.419Z",
+  "updatedAt": "2026-12-22T00:28:48.696Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "ボーカルの耳に痛い帯域を1つずつ探すのが面倒な人へ。WavesのCurves Equatorは、音を学習して共鳴や飛び出した周波数を自動で抑えるレゾナンスサプレッサー。サイドチェーンを学習させれば、ぶつかる帯域の逃げ場も作れます。12月23日まで無料。手作業のEQで足りているなら急がなくてよさそう。",
+  "textHash": "e93049a4172969b2c0df",
+  "mediaUrl": "https://media.wavescdn.com/images/products/plugins/max/curves-equator.jpg",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2135170655503212554",
+  "publishedAt": "2026-12-22T00:28:48.694Z"
+}
