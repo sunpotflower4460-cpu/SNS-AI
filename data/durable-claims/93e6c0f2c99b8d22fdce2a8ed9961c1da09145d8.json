@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:51207927640",
+  "status": "published",
+  "createdAt": "2026-12-23T00:25:51.114Z",
+  "updatedAt": "2026-12-23T00:25:52.048Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "サチュレーションに「記憶」がほしい人へ。RiverFlux AudioのMagnetic Matterは、磁性体そのものをモデル化した無料プラグイン。大きな音が次の小さな音の出方を変え、最大8回重ねるPrintsと40プリセット付き。ヒスや揺れは加えません。キーなし。定番テープ系で足りるなら急がなくてよさそう。",
+  "textHash": "983e5a69305a83d083ee",
+  "mediaUrl": "https://public-files.gumroad.com/tb2nzle953kubxa42u38ywfgqelq",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2135532302570832309",
+  "publishedAt": "2026-12-23T00:25:52.047Z"
+}
