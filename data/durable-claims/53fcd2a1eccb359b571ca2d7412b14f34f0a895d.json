@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:51320896744",
+  "status": "published",
+  "createdAt": "2026-12-23T11:28:13.261Z",
+  "updatedAt": "2026-12-23T11:28:14.157Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "サンプルのBPMとキーが分からない人へ。iggi toolsのiggi Tempoは、サンプルを置くとBPMとキーを判定してワープ済みにしてくれる、Ableton Live用のMax for Liveデバイス。12月24日まで無料です。Live SuiteかMax for Liveが必要なので、Abletonを使わない人は対象外。",
+  "textHash": "ac4296a2d777f5b3bdce",
+  "mediaUrl": "https://public-files.gumroad.com/57h3ldc9epg8babtx4eym22e1yfm",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2135698992981754005",
+  "publishedAt": "2026-12-23T11:28:14.156Z"
+}
