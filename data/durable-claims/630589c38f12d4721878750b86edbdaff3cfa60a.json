@@ -1,0 +1,21 @@
+{
+  "slotId": "music-tools-x:workflow:51574449648",
+  "status": "failed",
+  "createdAt": "2026-12-24T11:22:22.624Z",
+  "updatedAt": "2026-12-24T11:22:22.776Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "耳に痛い共鳴を切る作業を速くしたい人へ。Nail The MixのFreqSniperは、問題になりそうな周波数を自動検出してノッチを当てるEQ。Static／Dynamicの切り替えと、各ノッチの周波数・ゲイン・Qの調整ができます。無料配布中（メール登録で入手）。共鳴除去系を持っている人は急がなくてよさそう。",
+  "textHash": "ef378d2925570220f459",
+  "mediaUrl": "https://www.nailthemix.com/wp-content/uploads/2026/11/freq-sniper-rc.jpg",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "errorStatus": null,
+  "publishStage": "media",
+  "lastError": "Could not download media (403)."
+}

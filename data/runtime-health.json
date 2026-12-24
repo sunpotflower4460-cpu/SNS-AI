@@ -1,10 +1,11 @@
 {
   "circuits": {
     "music-tools-x:publish": {
-      "failures": 0,
+      "failures": 1,
+      "lastFailure": "2026-12-24T11:22:22.777Z",
       "lastSuccess": "2026-12-24T00:31:55.090Z",
-      "openUntil": null,
-      "lastError": null
+      "lastError": "Could not download media (403).",
+      "openUntil": null
     },
     "music-tools-x:research": {
       "failures": 0,
