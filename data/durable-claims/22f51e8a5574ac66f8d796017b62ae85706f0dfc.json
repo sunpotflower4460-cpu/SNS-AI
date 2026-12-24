@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:51473768895",
+  "status": "published",
+  "createdAt": "2026-12-24T00:31:53.129Z",
+  "updatedAt": "2026-12-24T00:31:55.085Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "オルゴールの音がほしい人へ。KlevgrandのSpeldosaは、Wintergatanがアコースティックギターを共鳴箱にして録ったオルゴール音源。Modern／Vintageなど4モデルと2つのRoomを切り替えられます。通常$9.99が1月6日まで無料。オルゴール系が手元にある人は急がなくてよさそう。",
+  "textHash": "fccf22db526583b9ed13",
+  "mediaUrl": "https://cdn.klevgrand.com/assets/ui_images/speldosa_UI_v103.png",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2135896212746240158",
+  "publishedAt": "2026-12-24T00:31:55.083Z"
+}
