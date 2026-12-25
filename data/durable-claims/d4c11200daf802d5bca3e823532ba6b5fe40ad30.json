@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:51776978613",
+  "status": "published",
+  "createdAt": "2026-12-25T11:21:04.806Z",
+  "updatedAt": "2026-12-25T11:21:07.052Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "スレイベルの音がほしい人へ。SoundRaveのSLEIGHZILLAは、サンプルなしで鈴の殻の中の衝突を物理モデリングする音源。5mmから10mのシェル、最大1024個の鈴、4素材に対応。本日12月25日までニュースレター登録で無料、明日から$1。季節もの以外では金属ドローンや神楽鈴に使う人向けです。",
+  "textHash": "909004d35c568f555628",
+  "mediaUrl": "https://plugin.soundrave.org/images/plugins/sleighzilla_plugin-ss.webp",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2136421977065746461",
+  "publishedAt": "2026-12-25T11:21:07.051Z"
+}
