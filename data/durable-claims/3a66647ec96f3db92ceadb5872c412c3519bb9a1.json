@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:51939835607",
+  "status": "published",
+  "createdAt": "2026-12-26T11:16:22.721Z",
+  "updatedAt": "2026-12-26T11:16:23.593Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "音を凍らせて砕く質感がほしい人へ。Moonwave FXのIcewaveは、トランジェント整形、チルトEQ、デチューン、グラニュラーリバーブ、ピンポンディレイの5エンジン入りマルチエフェクト。通常$30が12月27日まで無料。VST3／AUのみでPro Toolsは非対応。定番で足りている人は見送りでよさそう。",
+  "textHash": "d64cd908b9e45d0499b9",
+  "mediaUrl": "https://i.ytimg.com/vi/3quSPGbNJ_w/maxresdefault.jpg",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2136783176202846586",
+  "publishedAt": "2026-12-26T11:16:23.592Z"
+}
