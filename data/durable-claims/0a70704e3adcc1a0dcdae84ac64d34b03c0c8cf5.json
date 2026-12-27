@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:52030360220",
+  "status": "published",
+  "createdAt": "2026-12-27T00:17:33.272Z",
+  "updatedAt": "2026-12-27T00:17:34.670Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "音を壊して質感を作りたい人へ。iZotope Trashは、60種以上の歪みをXYパッドで4つまで混ぜられるディストーション。600種以上のIRを使うConvolveも搭載。通常¥16,200が日本限定で1月3日23:59まで無料、ライセンスがなくなり次第終了。普通の歪みで足りる人には過剰かも。",
+  "textHash": "df7de9c85d3a71890ddb",
+  "mediaUrl": "https://izotope.jp/wp-content/uploads/sites/2/2026/12/2612-ui-trash.jpg",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2136979767668646360",
+  "publishedAt": "2026-12-27T00:17:34.669Z"
+}
