@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:52283851930",
+  "status": "published",
+  "createdAt": "2026-12-28T11:18:36.481Z",
+  "updatedAt": "2026-12-28T11:18:37.759Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "組み合わせをランダムで試したい人へ。Moonwave FXのLuxonは、フィルターやコーラス、ディレイ、リバーブなど9種入りマルチエフェクト。ワンクリックで組み合わせを自動生成でき、各部は個別調整も可能。VST Alarmで1月15日まで無料。VST3／AUのみでPro Tools非対応。一から組む派には回り道かも。",
+  "textHash": "69839fedd92b0a2018a2",
+  "mediaUrl": "https://vstalarm.com/wp-content/uploads/2026/12/moonwave-luxon-gui.jpg",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2137508514495181054",
+  "publishedAt": "2026-12-28T11:18:37.758Z"
+}
