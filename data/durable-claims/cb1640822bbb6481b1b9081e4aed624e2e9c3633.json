@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:52515375879",
+  "status": "published",
+  "createdAt": "2026-12-29T11:56:51.607Z",
+  "updatedAt": "2026-12-29T11:56:53.101Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "きれいな残響ではなく、粗いローファイな響きがほしい人へ。Full Bucket MusicのSubverbは、ModulAir内蔵リバーブを独立させた無料プラグイン。つまみはPredelay、Size、Strain、Damp、Lengthの5つ。Strainでピッチシフトした残響も混ぜられます。自然な空間再現を求める人には向きません。",
+  "textHash": "f89eaa1933acfe2516da",
+  "mediaUrl": "https://www.fullbucket.de/music/images/fbsubverb.jpg",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2137880529970307437",
+  "publishedAt": "2026-12-29T11:56:53.100Z"
+}
