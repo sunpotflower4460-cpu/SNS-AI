@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:52417641451",
+  "status": "published",
+  "createdAt": "2026-12-29T00:32:42.041Z",
+  "updatedAt": "2026-12-29T00:32:43.571Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "リズムを手で置かずに作りたい人へ。HoRNetのRhyGenerator One MK2は、ユークリッドリズムでMIDIを作る永久無料プラグイン。ステップ数とヒット数を決めると均等配置され、Customで個別編集も可能。音は出さずMIDIのみ。手持ち音源と組む前提で、普通の打ち込みで足りる人には不要かも。",
+  "textHash": "4b9e381afbcf96116a64",
+  "mediaUrl": "https://www.hornetplugins.com/wp-content/uploads/2026/12/rhygenerator-one-mk2-dark-screenshot.png",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2137708355397517603",
+  "publishedAt": "2026-12-29T00:32:43.570Z"
+}
