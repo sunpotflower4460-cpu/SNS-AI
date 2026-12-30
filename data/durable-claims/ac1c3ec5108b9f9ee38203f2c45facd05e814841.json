@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:52738987534",
+  "status": "published",
+  "createdAt": "2026-12-30T11:18:59.422Z",
+  "updatedAt": "2026-12-30T11:19:01.839Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "グランドピアノの音源がほしい人へ。SoniccoutureのHammersmith Freeは、Steinway Model Dを録った4.8GBのKontakt音源。21ベロシティレイヤーで、無料のKontakt Playerで使えます。配布は1月4日まで。マイクはSchoeps MK4の1ペアのみなので、複数マイクを混ぜたい人はPro版向きです。",
+  "textHash": "a9c883fe30eb4d036c9f",
+  "mediaUrl": "https://www.soniccouture.com/images/library/img-20261207202105.jpg",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2138233391287836831",
+  "publishedAt": "2026-12-30T11:19:01.838Z"
+}
