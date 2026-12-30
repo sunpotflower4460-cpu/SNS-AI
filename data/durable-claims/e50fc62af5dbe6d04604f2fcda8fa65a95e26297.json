@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:52645451579",
+  "status": "published",
+  "createdAt": "2026-12-30T00:24:56.218Z",
+  "updatedAt": "2026-12-30T00:24:57.962Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "荒いシンセの音がほしい人へ。MorphoiceのPolymorphは、ソ連のFormanta Polivoksを回路モデリングしたデュオフォニック音源。プリセットは96種、パネルの表記は全部ロシア語です。ライセンスは12月31日まで無料。きれいで扱いやすい音がほしい人には向きません。",
+  "textHash": "6c01d8429e3431c3095c",
+  "mediaUrl": "https://www.morphoice.com/images/plugins/polymorph/polymorph-screenshot-1200.webp",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2138068790654996589",
+  "publishedAt": "2026-12-30T00:24:57.961Z"
+}
