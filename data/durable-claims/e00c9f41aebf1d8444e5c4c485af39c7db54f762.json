@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:52869592827",
+  "status": "published",
+  "createdAt": "2026-12-31T00:21:15.511Z",
+  "updatedAt": "2026-12-31T00:21:17.473Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "80年代ポリシンセの音を無料で試したい人へ。Surge Synth TeamのOB-Xfは、Oberheim OB系を題材にした無料・オープンソース音源。1.1でMPEに対応し、指の動きを23項目へ割り当てられます。最大32ボイスのユニゾンやOB-Xdパッチの読み込みも可能。すでにOB系で足りている人には急ぎではないかも。",
+  "textHash": "fd2f8d8469bf088c15bf",
+  "mediaUrl": "https://surge-synth-team.org/_astro/ob-xf-hero.BfbyVMac_Pr65o.webp",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2138430253122847114",
+  "publishedAt": "2026-12-31T00:21:17.472Z"
+}
