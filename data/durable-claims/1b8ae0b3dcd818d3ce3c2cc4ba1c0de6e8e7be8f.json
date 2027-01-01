@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:53061155843",
+  "status": "published",
+  "createdAt": "2027-01-01T00:18:58.402Z",
+  "updatedAt": "2027-01-01T00:18:59.568Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "ミックスにコンソールとテープの質感を足したい人へ。Swivel AudioのSum1は、トラック・バス・マスターに挿して使うプラグイン。ConsoleとTapeの2ノブで調整でき、全挿し分をSyncで一括操作できます。期間限定で無料、取れば永久ライセンス。サチュレーション系で足りている人は急がなくてよさそう。",
+  "textHash": "60ae887acfc43192f2f9",
+  "mediaUrl": "https://swivel-audio.com/images/sum1/tour/AllTracks.png",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2138792063093117081",
+  "publishedAt": "2027-01-01T00:18:59.567Z"
+}
