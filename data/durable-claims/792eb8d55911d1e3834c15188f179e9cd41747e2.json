@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:53130588965",
+  "status": "published",
+  "createdAt": "2027-01-01T11:15:09.347Z",
+  "updatedAt": "2027-01-01T11:15:10.364Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "ボーカルとパッドがぶつかる人へ。NolvraのFJORDは、サイドチェーンの音が鳴っている周波数だけを、鳴っている間だけ下げる無料ダッカー。全体を下げる通常のサイドチェーンと違い、他の帯域は残せます。23プリセット入り、アカウントもキーも不要。帯域の競合がなければ急ぐ必要はなさそう。",
+  "textHash": "1350f5aa9b8c83902c79",
+  "mediaUrl": "https://support.nolvra.com/images/support/fjord/window.webp",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2138957196108927338",
+  "publishedAt": "2027-01-01T11:15:10.363Z"
+}
