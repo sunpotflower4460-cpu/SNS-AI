@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:53221797765",
+  "status": "published",
+  "createdAt": "2027-01-02T00:17:48.763Z",
+  "updatedAt": "2027-01-02T00:17:49.824Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "息で管楽器を吹きたい人へ。Jared AmbroseのStarbreathは、サンプルを使わず物理モデリングで音を作る管楽器プラグイン。尺八やドゥドゥク、クラリネットなど12種入り、EWIなどウィンドコントローラ向け。ベータ版は1月31日まで無料、入手分はその後も使えます。鍵盤中心の人は急がなくてよさそう。",
+  "textHash": "4eda02e0fe8a055736b6",
+  "mediaUrl": "https://vsti.im-a-bird.com/assets/img/screen-hero.jpg?v=704b6e11ac",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2139154158481801692",
+  "publishedAt": "2027-01-02T00:17:49.823Z"
+}
