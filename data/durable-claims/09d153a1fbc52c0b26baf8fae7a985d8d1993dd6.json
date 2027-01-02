@@ -1,0 +1,20 @@
+{
+  "slotId": "music-tools-x:workflow:53290363372",
+  "status": "published",
+  "createdAt": "2027-01-02T11:22:44.544Z",
+  "updatedAt": "2027-01-02T11:22:45.836Z",
+  "account": "music-tools-x",
+  "platform": "x",
+  "source": "manual",
+  "text": "Gumdropのエフェクトを全部まとめて使いたい人へ。Gumdrop AudioのRackは、同社のプラグイン全種を好きな順に1列へ並べられる無料ラック。裏側ではノブへ動きを最大8つ割り当てられます。無料はアカウント登録つきで、未所持分は7日間だけ試用可。単体で足りる人は急がなくてよさそう。",
+  "textHash": "087129ad292f4d7d7eb7",
+  "mediaUrl": "https://gumdropaudio.com/rack/front.webp",
+  "mediaType": "image",
+  "mediaAltText": null,
+  "commercial": {
+    "kind": "organic",
+    "paidPartnership": false
+  },
+  "providerPostId": "2139321494157107344",
+  "publishedAt": "2027-01-02T11:22:45.835Z"
+}
